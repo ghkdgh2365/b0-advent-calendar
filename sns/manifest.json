@@ -287,6 +287,62 @@
         }
       ],
       "threads": []
+    },
+    {
+      "post_id": "2026-12-23_youtube_short_01",
+      "platform": "youtube",
+      "account": "@오렌지씨-o7r",
+      "channel_url": "https://www.youtube.com/channel/UC-0vo9PFTtuIZ2w47lKsjYw",
+      "channel_name": "오렌지씨",
+      "slot": 1,
+      "format": "short",
+      "post_at_kst": "2026-12-23T19:00:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/youtube/batches/2026-12-23_batch1/short_01.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/youtube/batches/2026-12-23_batch1/short_01_thumb.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/youtube/batches/2026-12-23_batch1/short_01_thumb.png"
+      ],
+      "caption_srt_url": "https://ghkdgh2365.github.io/b0-advent-calendar/youtube/batches/2026-12-23_batch1/short_01_ko.srt",
+      "duration_sec": 26.28,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "title": "사장님, 안 쓰는 구독료 아직 내고 있나요? | 3분 무료 진단",
+      "description": "사장님, 지난달 카드값에 안 쓰는 구독료가 섞여 있지 않으세요?\n\n앱 하나에 월 1만 원. 안 쓰면서도 1년이면 12만 원이 빠져나갑니다.\n확인할 건 세 가지 — 안 쓰는 구독, 중복 결제, 잊고 있는 자동결제.\n\n매달 새는 고정비, 3분이면 찾습니다.\n▶ LeakFinder 무료 3분 진단 (8문항 · 로그인 없음 · 입력값 저장 없음)\nhttps://ghkdgh2365.github.io/b0-advent-calendar/\n\n결과 페이지에서 예상 월 순절감액, 우선 개선 Top 3, 지원사업 점검 체크리스트를 1페이지 리포트로 정리해 드립니다.\n개선을 맡기고 싶다면 크몽에서 —\n· 크몽 #949864 · 월간 통합 운영 대행 (월 29만 원~) https://kmong.com/gig/949864\n· 크몽 #950049 · 7일 완성 AI 업무 시스템 구축 (55만 원~) https://kmong.com/gig/950049\n\n댓글에 ‘진단’을 남겨주시면 고정 댓글로 링크를 보내드려요.\n\n※ 이 영상은 AI 음성으로 제작되었습니다.\n※ LeakFinder 결과는 입력값과 공개 벤치마크로 계산한 추정치이며 실제 절감액을 보장하지 않습니다. 정부·지자체·공공기관과 무관한 민간 서비스입니다.\n\n#소상공인 #자영업자 #고정비절감 #구독료정리 #업무자동화 #사장님자동화 #오렌지씨 #LeakFinder",
+      "tags": [
+        "소상공인",
+        "자영업자",
+        "고정비절감",
+        "고정비",
+        "구독료정리",
+        "구독료",
+        "업무자동화",
+        "AI자동화",
+        "1인사업자",
+        "소상공인자동화",
+        "사장님",
+        "예약문자",
+        "리뷰관리",
+        "오렌지씨",
+        "LeakFinder"
+      ],
+      "hashtags": [
+        "#소상공인",
+        "#자영업자",
+        "#고정비절감",
+        "#구독료정리",
+        "#업무자동화",
+        "#사장님자동화",
+        "#오렌지씨",
+        "#LeakFinder"
+      ],
+      "pinned_comment": "무료 3분 진단(8문항 · 로그인 없음 · 입력값 저장 없음) → https://ghkdgh2365.github.io/b0-advent-calendar/\n결과에서 예상 월 순절감액·우선 개선 Top 3·지원사업 점검 체크리스트가 1페이지로 나옵니다. 댓글에 ‘진단’ 남겨주셔도 링크를 다시 드려요.\n(추정치·절감 보장 아님 / 정부·공공기관과 무관한 민간 서비스)",
+      "category": "Education",
+      "made_for_kids": false,
+      "altered_or_synthetic_content": true,
+      "visibility": "public",
+      "playlist": "새는 돈 찾기",
+      "upload_notes": "Shorts(9:16·26.28초). 공개 예약 2026-12-23 19:00 KST — 놓치면 2026-12-24 07:30 KST. 카테고리 교육 / 아동용 아님 / 변경된 콘텐츠(합성) 예(AI 음성) / 댓글 허용. 커버는 thumbnail_path, 자막은 caption_path(한국어, 선택). 게시 직후 pinned_comment 등록·고정, 재생목록 '새는 돈 찾기'에 추가. 48h 후 조회·평균 시청 지속·구독 전환·댓글 '진단' 수 기록.",
+      "threads": []
     }
   ],
   "threads": [
@@ -353,5 +409,6 @@
       "post_at_kst": "2026-12-26T22:00:00+09:00",
       "text": "소신발언: 사과할 때 ‘그럴 수도 있지’라고 말했던 적… 있으시죠?\n상대가 바랐던 건 해명이 아니라 ‘내 잘못이야’ 한마디였던 것 같은데.\n제일 듣기 싫은 사과 한 마디는 뭐예요?"
     }
-  ]
+  ],
+  "updated_at_kst": "2026-12-23T15:20:00+09:00"
 }
