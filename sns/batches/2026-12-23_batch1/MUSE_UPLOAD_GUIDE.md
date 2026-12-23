@@ -10,7 +10,7 @@
 
 ## 0. 한눈에 보는 업로드 체크리스트 (이번 배치 = 인스타 6개 + 스레드 9편)
 
-> 이번 배치부터 **매일 계정당 2개 = 슬롯1 캐러셀(오전·점심) + 슬롯2 릴스(저녁)**. 이 배치는 **12/24(목) 하루치 6개**다. (배포가 12/23 저녁보다 빨리 끝나면 그대로 12/24 슬롯부터 실행)
+> 이번 배치부터 **매일 계정당 2개 = 슬롯1 캐러셀(오전·점심) + 슬롯2 릴스(저녁)**. 이 배치는 **12/24(목) 하루치 6개**다. (제작·배포 시각이 12/23 15시대라 가장 이른 슬롯이 12/24 07:30 — manifest의 `post_at_kst`만 지키면 된다)
 
 | # | 슬롯 | 계정 | 형식 | 업로드 시각 (KST) | 올릴 파일 (순서대로) | 캡션 | 첫 댓글 |
 |---|---|---|---|---|---|---|---|
@@ -441,7 +441,7 @@
 - `posts[]` 공통: `post_id`, `account`, `slot`, `format`(`carousel`|`reel`), `post_at_kst`(ISO 8601 +09:00), `images`(절대 https URL 배열), `caption`, `first_comment`, `alt_text`, `threads[]`
 - 캐러셀: `images` = slide_01~05 절대 URL 5개
 - 릴스: 추가로 `video_url`, `cover_image`, `duration_sec`, `ratio`, `dimensions`, `script[]`
-- `threads[]`(계정별 3개 + 최상위 `threads` 9개): `{post_id, post_at_kst, text}` (최상위에는 `account`, `kind` 포함)
+- `threads`: 최상위 `threads` 배열 9개와 슬롯1(캐러셀) 항목의 `threads[]`에만 넣었다. **post_id 기준으로 딱 한 번만 게시**한다(슬롯2 릴스 항목의 `threads`는 빈 배열). 형식 `{post_id, post_at_kst, text}` (최상위에는 `account`, `kind` 추가)
 - `ttl_hint_seconds`: 1800 (Muse가 30분 간격으로 manifest를 다시 읽어도 됨)
 
 ---
