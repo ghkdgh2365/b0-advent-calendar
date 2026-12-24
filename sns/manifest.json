@@ -1,35 +1,35 @@
 {
   "schema_version": "1.0",
-  "batch_id": "2026-12-24_batch2",
-  "generated_at": "2026-12-24T07:40:00+09:00",
+  "batch_id": "2026-12-25_batch3",
+  "generated_at": "2026-12-25T07:35:00+09:00",
   "timezone": "Asia/Seoul",
-  "base_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-24_batch2",
-  "guide_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-24_batch2/MUSE_UPLOAD_GUIDE.md",
-  "research_sources_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-24_batch2/research_sources.md",
+  "base_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3",
+  "guide_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/MUSE_UPLOAD_GUIDE.md",
+  "research_sources_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/research_sources.md",
   "ttl_hint_seconds": 1800,
-  "notes": "Muse가 이 manifest를 읽어 post_at_kst(Asia/Seoul) 시각에 게시한다. format=carousel이면 images 순서대로 slide_01→slide_05 업로드. format=reel이면 video_url을 업로드하고 cover_image를 커버로 지정(무음 mp4, 현장에서 오디오 추가 가능). 게시 직후 first_comment를 첫 댓글로 등록. threads는 최상위 threads 배열(기존 9 + 신규 6 = 15개)과 각 배치 슬롯1(carousel) 항목에만 있으니 post_id 기준으로 한 번만 게시한다(중복 게시 금지). threads 각 항목은 해당 계정 Threads에 text를 그대로 텍스트 포스트로 게시(인스타 캡션 복붙 금지, 미디어 첨부 없음).",
+  "notes": "Muse가 이 manifest를 읽어 post_at_kst(Asia/Seoul) 시각에 게시한다. format=carousel이면 images 순서대로 slide_01→slide_05 업로드. format=reel이면 video_url을 업로드하고 cover_image를 커버로 지정(무음 mp4, 현장에서 오디오 추가 가능). 게시 직후 first_comment를 첫 댓글로 등록. threads는 최상위 threads 배열(기존 15 + 신규 6 = 21개)과 각 배치 슬롯1(carousel) 항목에만 있으니 post_id 기준으로 한 번만 게시한다(중복 게시 금지). threads 각 항목은 해당 계정 Threads에 text를 그대로 텍스트 포스트로 게시(인스타 캡션 복붙 금지, 미디어 첨부 없음).",
   "cadence_rule": "매일 계정당 2개(하루 총 6개): 슬롯1 캐러셀 = 오전/점심, 슬롯2 릴스 = 저녁. 같은 시각 일괄 게시 금지(계정 간 최소 30분 간격).",
   "accounts": [
     {
       "account": "berakio.kr",
       "handle": "@berakio.kr",
-      "series": "사장님 자동화 노트 · 02",
+      "series": "사장님 자동화 노트 · 03",
       "focus": "소상공인·1인 창업자 업무 자동화 (오렌지씨 / BERAKIO)",
-      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-24_batch2/berakio/"
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/"
     },
     {
       "account": "sanasa.team",
       "handle": "@sanasa.team",
       "series": "GOOD MORNING · VOL.5",
       "focus": "청년 아침습관 캠페인 굿무닝 시즌5 (무무연구소 × 사나사)",
-      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-24_batch2/sanasa/"
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/"
     },
     {
       "account": "basementzerob0",
       "handle": "@basementzerob0",
-      "series": "연애 문장 처방 · 02",
+      "series": "연애 문장 처방 · 03",
       "focus": "연애·썸·부부 소통 문장 (오렌지씨)",
-      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-24_batch2/basementzerob0/"
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/"
     }
   ],
   "posts": [
@@ -583,6 +583,246 @@
         }
       ],
       "threads": []
+    },
+    {
+      "post_id": "2026-12-26_sanasa_carousel_01",
+      "account": "sanasa.team",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2026-12-26T07:30:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/slide_05.png"
+      ],
+      "caption": "굿무닝 시즌 5, 신청 마감이 오늘(12.26 토) 밤 12시예요.\n\n12월 28일(월)부터 1월 8일(금)까지, 평일 10일 · 온라인 · 무료.\n아침에 딱 하나만 정해서, 카카오톡 오픈채팅에 사진이나 한 줄로 인증해요.\n\n신청 전, 세 가지만 확인하세요.\n· 활동 기간: 12.28(월)~1.8(금) · 평일 10일 · 온라인(카톡 오픈채팅 + 인증 앱)\n· 참가비 무료 · 완주 선물은 없어요\n· 대신 매일 아침, 같이 이어 가는 사람들이 있어요\n\n신청하면 이렇게 진행돼요.\n1) 오늘 밤 12시까지: 신청 폼에 이름·연락처 남기기\n2) 12.27(일): 참여 안내 문자 받기\n3) 12.28(월): 아침 한 가지 시작 (1.8(금)까지)\n\n· 신청 폼: forms.gle/fXHa7chMeJEkqYLD8 (프로필 링크)\n· 문의: sanasa.team@gmail.com\n\n댓글에 ‘아침’ 한 글자만 남겨주시면 신청 링크를 DM으로 보내드려요.\n오늘 밤 12시, 마감이에요 ☀️\n\n#굿무닝 #무무연구소 #사나사 #아침습관 #청년지원",
+      "first_comment": "‘아침’ 남기면 신청 링크 DM으로 보내드려요 ☀️ 오늘(12.26 토) 밤 12시 마감 · 활동 12.28(월)~1.8(금) · 평일 10일 · 무료 · 온라인",
+      "alt_text": "종이 위 아침 햇살이 드는 침대 옆 물컵 사진과 ‘오늘 밤 12시, 신청이 닫혀요.’ 큰 글씨가 있는 sanasa.team 표지. 이어지는 4장에서 신청 전 확인할 세 가지, 나만의 아침 한 가지 예시 6개, 이런 분께 맞는 대상 4가지, 12.28~1.8 일정과 오늘(12.26) 밤 12시 마감·신청 폼 안내를 담았다.",
+      "threads": [
+        {
+          "post_id": "2026-12-26_sanasa_thread_06",
+          "post_at_kst": "2026-12-26T10:30:00+09:00",
+          "text": "굿무닝 시즌 5 신청, 오늘 밤 12시에 닫혀요.\n아직 고민 중이라면 — 내일 아침, 딱 하나만 바꾼다면 뭘 바꾸고 싶어요?\n댓글에 남겨주시면 아침 한 가지 같이 골라드릴게요. (‘아침’ 남기면 신청 링크도 DM으로 보내드려요 ☀️)"
+        },
+        {
+          "post_id": "2026-12-26_sanasa_thread_07",
+          "post_at_kst": "2026-12-26T16:30:00+09:00",
+          "text": "아침 한 가지 고르는 기준 3개 —\n① 1분 안에 끝나는 것 ② 앉아서 할 수 있는 것 ③ 매일 같은 자리에서 되는 것.\n거창할수록 오래 못 가요. 굿무닝 시즌 5, 오늘 밤 12시 마감이에요."
+        }
+      ]
+    },
+    {
+      "post_id": "2026-12-26_berakio_carousel_01",
+      "account": "berakio.kr",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2026-12-26T12:00:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/slide_05.png"
+      ],
+      "caption": "연말 정산 전에, 챙길 숫자 3개만 봐도 돼요.\n매출 · 반복비 · 시간.\n\n정산은 세금만 보는 게 아니에요.\n12월 31일 숫자가 1월 25일 부가세 신고, 5월 종합소득세로 이어져요.\n\n1) 매출 — 카드·현금·배달앱·계좌 입금을 월별 한 표에 모아요.\n2) 반복비 — 매달 자동이체로 나가는 돈을 한 줄씩 적고, 안 쓰는 건 표시해요.\n3) 시간 — 하루 반복 업무 한 줄. “누가 해도 되는 일”과 “나만 할 수 있는 일”로 나눠요.\n\n숫자는 실적 자랑이 아니라, 내 가게의 지도예요.\n1월에 뭘 바꿀지가 숫자 세 줄에서 보여요.\n\n(※ 예시예요. 가게 상황에 맞게 항목을 바꿔 쓰세요. 세금 신고·증빙 처리는 세무사와 확인하세요.)\n\n댓글에 ‘내 업무 하나’를 한 줄로 남겨주세요.\n(예: “카드·배달앱 매출 합치는 걸 매달 손으로 해요.”)\n자동화 가능한지 먼저 살펴보고, 답글에 정리해 드릴게요. 프로필 2번 3분 진단도 열려 있어요.\n오렌지씨는 작은 가게·1인 사업자를 위한 웹사이트·앱·업무 자동화를 만들고 운영까지 맡습니다. 초기 제작비 0원, 운영·유지보수만 월 구독.\n\n#소상공인 #자영업자 #업무자동화 #연말정산 #오렌지씨",
+      "first_comment": "예시처럼 ‘매일 반복하는 일 하나’만 적어주세요. 예) ‘카드·배달앱 매출 합치는 걸 매달 손으로 해요’ → 자동화 가능한지 하나씩 답글 달아드려요.",
+      "alt_text": "검정 바탕에 앰버 강조 글씨로 ‘연말 정산 전에, 챙길 숫자 3개’가 적힌 berakio.kr 표지. 이어지는 4장에서 정산이 세금만 보는 게 아닌 이유, 매출·반복비·시간을 어디서 보는지 체크리스트, 숫자 있는 가게 vs 없는 가게 비교, 댓글에 ‘내 업무 하나’ CTA를 담았다.",
+      "threads": [
+        {
+          "post_id": "2026-12-26_berakio_thread_06",
+          "post_at_kst": "2026-12-26T11:30:00+09:00",
+          "text": "소신발언: 연말 정산은 세금 신고가 아니라, 내년 1월의 가격표를 정하는 일이라고 봐요.\n12월 31일 전에 매출·반복비·시간 세 줄만 적어두세요.\n올해 숫자 하나만 꼽으라면, 사장님은 뭘 먼저 보시겠어요?"
+        },
+        {
+          "post_id": "2026-12-26_berakio_thread_07",
+          "post_at_kst": "2026-12-26T20:30:00+09:00",
+          "text": "12월 31일 전에 해두면 좋은 것 — 카드·배달앱·계좌 매출 내역을 월별 한 표에 모으기.\n5월 종합소득세 때 1년치 영수증을 뒤지지 않아도 돼요.\n(세부 처리와 신고는 세무사와 확인하세요!)"
+        }
+      ]
+    },
+    {
+      "post_id": "2026-12-26_basement_carousel_01",
+      "account": "basementzerob0",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2026-12-26T12:30:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/slide_05.png"
+      ],
+      "caption": "답장이 없을 때, “왜?” 대신 받는 한 문장.\n\n‘왜 답이 없어?’는 확인을 받아내는 말이 되고,\n‘바빠? 시간 될 때 한 줄만’은 답할 부담을 낮춰줘요.\n\n답장이 없을 때, 3쌍만 바꿔 말해보세요.\n· “왜 답이 없어?” → “바빠? 시간 될 때 한 줄만.”\n· “너 나 싫어졌어?” → “요즘 바쁜가 봐. 내 생각 나면 말 걸어줘.”\n· “답장 언제 할 건데?” → “같이 먹기로 한 거, 내가 하나 더 확인해서 정할게.”\n\n한 문장 공식 3요소\n1) 안부로 시작하기 — “바빠 보이길래 안부만 남겨.”\n2) 내 상태를 한 줄 덧붙이기 — “나는 잘 지내. 네 얘기도 궁금해.”\n3) 답할 선택권 주기 — “시간 될 때 한 줄만 보내줘.”\n\n침묵의 이유는 하나가 아니에요. ‘나를 거부하는 신호’라고 단정하지 않아도 돼요.\n한 번 보내고, 내 일상으로 돌아와요.\n\n오렌지씨는 연애·썸·부부 사이에서 말문이 막히는 순간에, 판단 없이 듣고 건넬 문장 하나를 찾아드려요.\n댓글에 ‘문장’ 두 글자만 남겨주시면, 상황별로 바로 쓸 수 있는 무료 문장 10개를 DM으로 보내드릴게요.\n(전자책 《상황별 문장 30개》 17,000원 · 1:1 연애 고민 상담 20분 19,000원부터 — 프로필 링크)\n\n#연애상담 #연애문장 #연인 #소통 #오렌지씨",
+      "first_comment": "‘문장’ 남겨주시면 무료 문장 10개 보내드려요. 상황을 한 줄 더 적어주시면 DM에서 이어서 봐드릴게요.",
+      "alt_text": "세이지 색 바탕에 ‘왜 답이 없어?’ 대신 ‘바빠? 시간 될 때 한 줄만.’을 비교한 2열 카드가 있는 basementzerob0 표지. 이어지는 4장에서 답이 없을 때 혼자 커지는 생각 사이클, 같은 상황을 바꿔 말하는 문장 3쌍, 한 문장 공식 3요소와 스크립트, 댓글 ‘문장’ 무료 문장 10개 DM 안내를 담았다.",
+      "threads": [
+        {
+          "post_id": "2026-12-26_basement_thread_06",
+          "post_at_kst": "2026-12-26T14:00:00+09:00",
+          "text": "답장이 늦게 왔을 때, ‘왜 이제야?’라고 묻는 사람과 ‘바빴구나’ 하고 넘기는 사람 — 어느 쪽이세요?\n저는 한 번은 묻고, 한 번은 넘기려고 노력 중이에요.\n올해 제일 답답했던 ‘답 없는 카톡’ 상황도 하나 들려주세요."
+        },
+        {
+          "post_id": "2026-12-26_basement_thread_07",
+          "post_at_kst": "2026-12-26T18:30:00+09:00",
+          "text": "답장이 없을 때, ‘왜?’를 빼고 한 줄만 보내보세요.\n“바빠 보이길래 안부만 남겨. 나는 잘 지내. 시간 될 때 한 줄만 보내줘.”\n한 번 보내고 내 일상으로 돌아오는 것까지가 한 세트예요."
+        }
+      ]
+    },
+    {
+      "post_id": "2026-12-26_sanasa_reel_01",
+      "account": "sanasa.team",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2026-12-26T19:00:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/sanasa/reel_cover.png"
+      ],
+      "duration_sec": 12.9,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "굿무닝 시즌 5, 오늘 밤 12시에 신청이 닫혀요.\n\n· 활동: 12.28(월)~1.8(금) · 평일 10일 · 온라인\n· 대상: 아침 습관을 만들고 싶은 청년 누구나 · 무료\n· 진행: 카카오톡 오픈채팅 + 인증 앱\n· 참여 안내: 12.27(일) 문자로\n· 신청 마감: 12.26(토) 밤 12시\n\n아침에 딱 하나만 정해요. 물 한 컵, 커튼 열기, 스트레칭 5분.\n평일 아침에 인증 한 장 남기고, 서로 한마디 해줘요.\n완주 선물은 없어요. 작은 아침 하나면 충분해요.\n\n댓글에 ‘아침’ 한 글자 남기면 신청 링크를 DM으로 보내드려요.\n신청 폼: forms.gle/fXHa7chMeJEkqYLD8\n\n#굿무닝 #무무연구소 #사나사 #아침습관 #청년지원",
+      "first_comment": "‘아침’ 남기면 신청 링크 DM으로 보내드려요 ☀️ 오늘(12.26 토) 밤 12시 마감 · 활동 12.28(월)~1.8(금) · 평일 10일 · 무료 · 온라인",
+      "alt_text": "9:16 세로 영상. 아침 물컵 사진과 ‘굿무닝 시즌 5, 오늘 밤 12시 마감이에요.’ 훅으로 시작해, ‘12월 28일(월)부터 평일 10일, 온라인·무료’, ‘아침 한 가지 정하고, 카톡에 인증 한 줄’, 짙은 초록 화면의 ‘12월 27일(일) 안내 문자’, ‘댓글에 아침 → 신청 링크 DM’ 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.7s",
+          "visual": "아침 물컵 사진 풀블리드 + 위쪽 종이색 그라디언트",
+          "text": "굿무닝 시즌 5, 오늘 밤 12시 마감이에요. / 12.28(월) 시작 · 평일 10일 · 무료 · 온라인"
+        },
+        {
+          "cut": 2,
+          "t": "2.7–5.0s",
+          "visual": "종이색 워시 + 큰 명조 3행",
+          "text": "12월 28일(월)부터 평일 10일, 온라인 · 무료. / 1.8(금)까지 · 청년 누구나 · 참가비 무료"
+        },
+        {
+          "cut": 3,
+          "t": "5.0–7.6s",
+          "visual": "종이색 워시 + 큰 명조 2행",
+          "text": "아침 한 가지 정하고, 카톡에 인증 한 줄. / 물 한 컵, 커튼 열기, 스트레칭 5분. 평일 아침, 사진 한 장 또는 한 줄로 인증해요."
+        },
+        {
+          "cut": 4,
+          "t": "7.6–10.1s",
+          "visual": "짙은 초록 풀스크린",
+          "text": "12월 27일(일), 안내 문자 보내드려요. / 아침은 12.28(월)부터. 오늘 밤 12시까지 신청하면 돼요."
+        },
+        {
+          "cut": 5,
+          "t": "10.1–12.9s",
+          "visual": "물컵 사진 + 종이색 그라디언트",
+          "text": "댓글에 ‘아침’ → 신청 링크 DM / forms.gle/fXHa7chMeJEkqYLD8 / 신청 마감 오늘(12.26 토) 밤 12시 / @sanasa.team"
+        }
+      ],
+      "threads": []
+    },
+    {
+      "post_id": "2026-12-26_berakio_reel_01",
+      "account": "berakio.kr",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2026-12-26T19:30:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/berakio/reel_cover.png"
+      ],
+      "duration_sec": 13.1,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "연말 정산 전에, 챙길 숫자 3개.\n매출 · 반복비 · 시간.\n\n✗ “정산은 세무사가 다 해주죠.” — 세금은 결과예요.\n✓ “12월 31일 전에 세 줄만 적어요.”\n1) 매출 — 카드·현금·배달앱 한 표에\n2) 반복비 — 매달 자동이체 내역\n3) 시간 — 하루 반복 업무 한 줄\n\n숫자는 실적 자랑이 아니라, 1월의 지도예요.\n12월 31일 숫자가 1월 25일 부가세, 5월 종합소득세로 이어져요.\n(※ 예시예요. 세부 처리·신고는 세무사와 확인하세요.)\n\n댓글에 ‘내 업무 하나’만 적어주세요. 연말 숫자 정리 자동화가 가능한지 먼저 봐드려요.\n· 초기 제작비 0원 · 운영·유지보수만 월 구독\n· 프로필 2번 3분 진단\n\n#소상공인 #자영업자 #업무자동화 #연말정산 #오렌지씨",
+      "first_comment": "예시처럼 ‘매일 반복하는 일 하나’만 적어주세요. 예) ‘카드·배달앱 매출 합치는 걸 매달 손으로 해요’ → 자동화 가능한지 하나씩 답글 달아드려요.",
+      "alt_text": "9:16 세로 영상. 검정 화면에 ‘연말 정산 전에, 챙길 숫자 3개’ 훅으로 시작해, ✗ ‘정산은 세무사가 다 해주죠.’, ✓ 매출·반복비·시간 세 줄 적기, ‘숫자는 실적 자랑이 아니라 1월의 지도예요’, ‘댓글에 내 업무 하나’ CTA 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.7s",
+          "visual": "짙은 검정 풀스크린 + 앰버 글로우",
+          "text": "연말 정산 전에, 챙길 숫자 3개. / 매출 · 반복비 · 시간 — 이 셋만 먼저 적어보세요."
+        },
+        {
+          "cut": 2,
+          "t": "2.7–5.1s",
+          "visual": "검정 바탕 카드, ✗ 흔히 하는 말",
+          "text": "✗ “정산은 세무사가 다 해주죠.” / 세금은 결과예요. 1월에 뭘 바꿀지는 가게의 숫자가 알려줘요."
+        },
+        {
+          "cut": 3,
+          "t": "5.1–7.9s",
+          "visual": "앰버 테두리 카드, ✓ 이렇게 해요",
+          "text": "✓ 01 매출 / 02 반복비 / 03 시간 / 12월 31일 전에, 세 줄만 적어요."
+        },
+        {
+          "cut": 4,
+          "t": "7.9–10.3s",
+          "visual": "짙은 검정 풀스크린 + 큰 문장",
+          "text": "숫자는 실적 자랑이 아니라, 1월의 지도예요. / 12월 31일 숫자가 1월 25일 부가세, 5월 종합소득세로 이어져요."
+        },
+        {
+          "cut": 5,
+          "t": "10.3–13.1s",
+          "visual": "짙은 검정 풀스크린 + 앰버 CTA",
+          "text": "댓글에 ‘내 업무 하나’만 적어주세요. / 연말 숫자 정리 자동화가 가능한지 먼저 봐드려요. / @berakio.kr · 프로필 2번 3분 진단 / 초기 제작비 0원 · 운영·유지보수만 월 구독"
+        }
+      ],
+      "threads": []
+    },
+    {
+      "post_id": "2026-12-26_basement_reel_01",
+      "account": "basementzerob0",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2026-12-26T21:00:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-25_batch3/basementzerob0/reel_cover.png"
+      ],
+      "duration_sec": 13.1,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "답장이 없을 때, “왜?” 대신 받는 한 문장.\n\n✗ “왜 답이 없어?” — 확인을 받아내는 말이 돼요.\n✓ “바빠? 시간 될 때 한 줄만.” — 답할 부담을 낮춰줘요.\n\n‘왜’를 빼고 ‘시간 될 때’를 넣어보세요.\n1) 안부로 시작하기\n2) 내 상태를 한 줄 덧붙이기\n3) 답할 선택권 주기\n“바빠 보이길래 안부만 남겨. 나는 잘 지내. 시간 될 때 한 줄만 보내줘.”\n\n침묵의 이유는 하나가 아니에요.\n한 번 보내고, 내 일상으로 돌아와요.\n\n댓글에 ‘문장’ 두 글자만 남기면, 답장이 없을 때 바로 쓸 수 있는 무료 문장 10개를 DM으로 보내드려요.\n\n#연애상담 #연애문장 #연인 #소통 #오렌지씨",
+      "first_comment": "‘문장’ 남겨주시면 무료 문장 10개 보내드려요. 상황을 한 줄 더 적어주시면 DM에서 이어서 봐드릴게요.",
+      "alt_text": "9:16 세로 영상. 세이지 화면에 ‘답장이 없을 때, 왜? 대신 한 문장.’ 훅으로 시작해, ✗ ‘왜 답이 없어?’, ✓ ‘바빠? 시간 될 때 한 줄만.’, ‘왜를 빼고 시간 될 때를 넣어보세요’, ‘댓글에 문장 → 무료 문장 10개 DM’ 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.8s",
+          "visual": "세이지 풀스크린 + 명조 큰 문장",
+          "text": "답장이 없을 때, ‘왜?’ 대신 한 문장. / 재촉 대신, 안부를 묻는 한 줄."
+        },
+        {
+          "cut": 2,
+          "t": "2.8–5.2s",
+          "visual": "흰 카드, ✗ 흔히 하는 말",
+          "text": "✗ “왜 답이 없어?” / 확인을 받아내는 말이 돼요."
+        },
+        {
+          "cut": 3,
+          "t": "5.2–7.9s",
+          "visual": "딥그린 카드, ✓ 이렇게 말해요",
+          "text": "✓ “바빠? 시간 될 때 한 줄만.” / 답할 부담을 낮춰줘요."
+        },
+        {
+          "cut": 4,
+          "t": "7.9–10.3s",
+          "visual": "세이지 풀스크린 + 큰 문장",
+          "text": "‘왜’를 빼고 ‘시간 될 때’를 넣어보세요. / 침묵의 이유는 하나가 아니에요. 한 번 보내고, 내 일상으로 돌아와요."
+        },
+        {
+          "cut": 5,
+          "t": "10.3–13.1s",
+          "visual": "세이지 풀스크린 + CTA",
+          "text": "댓글에 ‘문장’ → 무료 문장 10개 DM / @basementzerob0 / 《상황별 문장 30개》 · 1:1 상담은 프로필 링크"
+        }
+      ],
+      "threads": []
     }
   ],
   "threads": [
@@ -690,7 +930,49 @@
       "kind": "실전 문장",
       "post_at_kst": "2026-12-25T22:30:00+09:00",
       "text": "소신발언: 연말에 다투는 건 일정이나 돈 때문이 아니라, 바빠서 마음 표현을 아꼈기 때문이라고 봐요.\n오늘 한 줄만 먼저 보내보세요. “요즘 바쁘지? 나는 잘 지내. 네 얘기도 듣고 싶어.”\n올해 마지막으로 고맙다고 못 한 말 있나요?"
+    },
+    {
+      "post_id": "2026-12-26_sanasa_thread_06",
+      "account": "sanasa.team",
+      "kind": "댓글 유도 질문",
+      "post_at_kst": "2026-12-26T10:30:00+09:00",
+      "text": "굿무닝 시즌 5 신청, 오늘 밤 12시에 닫혀요.\n아직 고민 중이라면 — 내일 아침, 딱 하나만 바꾼다면 뭘 바꾸고 싶어요?\n댓글에 남겨주시면 아침 한 가지 같이 골라드릴게요. (‘아침’ 남기면 신청 링크도 DM으로 보내드려요 ☀️)"
+    },
+    {
+      "post_id": "2026-12-26_sanasa_thread_07",
+      "account": "sanasa.team",
+      "kind": "실전 팁",
+      "post_at_kst": "2026-12-26T16:30:00+09:00",
+      "text": "아침 한 가지 고르는 기준 3개 —\n① 1분 안에 끝나는 것 ② 앉아서 할 수 있는 것 ③ 매일 같은 자리에서 되는 것.\n거창할수록 오래 못 가요. 굿무닝 시즌 5, 오늘 밤 12시 마감이에요."
+    },
+    {
+      "post_id": "2026-12-26_berakio_thread_06",
+      "account": "berakio.kr",
+      "kind": "소신발언",
+      "post_at_kst": "2026-12-26T11:30:00+09:00",
+      "text": "소신발언: 연말 정산은 세금 신고가 아니라, 내년 1월의 가격표를 정하는 일이라고 봐요.\n12월 31일 전에 매출·반복비·시간 세 줄만 적어두세요.\n올해 숫자 하나만 꼽으라면, 사장님은 뭘 먼저 보시겠어요?"
+    },
+    {
+      "post_id": "2026-12-26_berakio_thread_07",
+      "account": "berakio.kr",
+      "kind": "실전 팁",
+      "post_at_kst": "2026-12-26T20:30:00+09:00",
+      "text": "12월 31일 전에 해두면 좋은 것 — 카드·배달앱·계좌 매출 내역을 월별 한 표에 모으기.\n5월 종합소득세 때 1년치 영수증을 뒤지지 않아도 돼요.\n(세부 처리와 신고는 세무사와 확인하세요!)"
+    },
+    {
+      "post_id": "2026-12-26_basement_thread_06",
+      "account": "basementzerob0",
+      "kind": "댓글 유도 질문",
+      "post_at_kst": "2026-12-26T14:00:00+09:00",
+      "text": "답장이 늦게 왔을 때, ‘왜 이제야?’라고 묻는 사람과 ‘바빴구나’ 하고 넘기는 사람 — 어느 쪽이세요?\n저는 한 번은 묻고, 한 번은 넘기려고 노력 중이에요.\n올해 제일 답답했던 ‘답 없는 카톡’ 상황도 하나 들려주세요."
+    },
+    {
+      "post_id": "2026-12-26_basement_thread_07",
+      "account": "basementzerob0",
+      "kind": "실전 문장",
+      "post_at_kst": "2026-12-26T18:30:00+09:00",
+      "text": "답장이 없을 때, ‘왜?’를 빼고 한 줄만 보내보세요.\n“바빠 보이길래 안부만 남겨. 나는 잘 지내. 시간 될 때 한 줄만 보내줘.”\n한 번 보내고 내 일상으로 돌아오는 것까지가 한 세트예요."
     }
   ],
-  "updated_at_kst": "2026-12-24T07:40:00+09:00"
+  "updated_at_kst": "2026-12-25T07:35:00+09:00"
 }
