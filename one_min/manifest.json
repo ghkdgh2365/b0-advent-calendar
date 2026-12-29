@@ -1,0 +1,354 @@
+{
+  "schema_version": "one_min-1.0",
+  "batch_id": "2026-12-30_launch",
+  "generated_at": "2026-12-29T09:45:00+09:00",
+  "updated_at_kst": "2026-12-29T09:45:00+09:00",
+  "timezone": "Asia/Seoul",
+  "ttl_hint_seconds": 1800,
+  "stop": false,
+  "notes": "1분한입 런치 배치(EP.01 v2 애니메이션 에디션 3편). 이 피드의 대상은 「1분한입」 전용 인스타그램 계정 @basementzero 1개뿐이며, 기존 연애 계정 @basementzerob0(영숫자 0)과는 완전히 별개 계정이다. Muse는 post_at_kst(Asia/Seoul) ±2분에 @basementzero 인스타그램에 게시하고, 게시 직후 first_comment를 첫 댓글로 고정한다. format=cardnews는 images 6장 캐러셀, toon은 첫 이미지 1장, short는 video_url 업로드+cover_image 커버. youtube 필드는 Muse가 처리하지 않는다(1차에는 Os/후속 자동화).",
+  "base_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min",
+  "manifest_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/manifest.json",
+  "guide_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/MUSE_PROMPT_ONE_MIN.md",
+  "channel": {
+    "brand": "1분한입",
+    "instagram_handle": "@basementzero",
+    "instagram_handle_status": "확정 (Os, 2026-12-29 09:31 KST)",
+    "instagram_handle_note": "「1분한입」 전용 인스타그램 계정의 임시 핸들. 정확한 핸들이 확인되면 이 한 줄(channel.instagram_handle)만 교체한다. 기존 연애 계정 @basementzerob0(뒤에 영숫자 0)과 완전히 다른 계정 — 섞지 말 것.",
+    "instagram_url": "https://www.instagram.com/basementzero/",
+    "youtube_email": "sanasa.team@gmail.com",
+    "youtube_channel_id": "UCrqpF2RSGMUymsz_xq7h6Zg",
+    "youtube_channel_name": "사나사",
+    "youtube_channel_name_planned": "1분한입",
+    "youtube_channel_name_note": "2026-12-29 현재 채널명은 기존 '사나사' 그대로(변경 보류). 재생목록 5개는 '1분한입 | 시리즈명'으로 생성 완료.",
+    "youtube_handle": "@sanasa-team",
+    "youtube_channel_url": "https://www.youtube.com/@sanasa-team",
+    "display_name": "1분한입 | 1분 정보·상식·과학·역사"
+  },
+  "transition": {
+    "mode": "parallel_independent",
+    "effective_from_kst": "2026-12-30T00:00:00+09:00",
+    "sns_manifest_untouched": true,
+    "accounts_independent": true,
+    "summary": "두 인스타 계정 완전 독립 운영 — 이 피드는 @basementzero 전용이고, sns/manifest.json(@basementzerob0·Threads)은 덮어쓰거나 건너뛰지 않고 그대로 계속 운영한다.",
+    "rules": [
+      "one_min/manifest.json 게시물은 오직 channel.instagram_handle(@basementzero) 계정에만 게시한다.",
+      "sns/manifest.json은 절대 수정·대체하지 않는다: @basementzerob0(연애 문장 처방 시리즈) 게시물은 날짜와 무관하게 기존 규칙 그대로 전부 계속 게시한다(건너뛰기·전환 없음).",
+      "두 피드를 같은 계정에 합쳐 게시하지 않는다 — @basementzero와 @basementzerob0는 서로 다른 계정이다.",
+      "기존 게시물·하이라이트는 삭제하지 않는다.",
+      "Threads는 sns/manifest.json 쪽만 사용한다. one_min 게시물은 Threads에 올리지 않는다."
+    ],
+    "other_feed": {
+      "path": "sns/manifest.json",
+      "account": "@basementzerob0",
+      "handling": "unchanged — 기존 파이프라인 그대로 계속 운영 (건너뛰기·전환 없음)"
+    },
+    "no_dual_post": true,
+    "keep_old_posts": true,
+    "threads": "sns/manifest.json 쪽만 사용. one_min 게시물은 Threads에 올리지 않는다."
+  },
+  "profile": {
+    "apply": true,
+    "profile_version": "2026-12-30_1",
+    "display_name": "1분한입 | 1분 정보·상식·과학·역사",
+    "bio": "1분 한입, 한 입에 먹는 지식 🥄\n이슈 3줄 · 상식 리셋 · 사이언스 드롭 · 역사 반전 · 59초 팩트\n매일 12:30 카드뉴스·툰 / 18:30 쇼츠·릴스\n유튜브 @sanasa-team 재생목록 5개",
+    "category": "교육",
+    "profile_image_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/profile/channel_avatar.png",
+    "links": [
+      {
+        "title": "유튜브 1분한입",
+        "url": "https://www.youtube.com/@sanasa-team"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "이슈 3줄",
+        "cover_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/profile/series_cover_01_issue.png",
+        "color": "#E23B2E",
+        "item_post_ids": []
+      },
+      {
+        "title": "상식 리셋",
+        "cover_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/profile/series_cover_02_common.png",
+        "color": "#1E9E6A",
+        "item_post_ids": []
+      },
+      {
+        "title": "사이언스 드롭",
+        "cover_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/profile/series_cover_03_science.png",
+        "color": "#2563EB",
+        "item_post_ids": [
+          "2026-12-30_one_min_cardnews_ep01",
+          "2026-12-30_one_min_short_ep01"
+        ]
+      },
+      {
+        "title": "역사 반전",
+        "cover_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/profile/series_cover_04_history.png",
+        "color": "#B7791F",
+        "item_post_ids": [
+          "2026-12-31_one_min_toon_ep01"
+        ]
+      },
+      {
+        "title": "59초 팩트",
+        "cover_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/profile/series_cover_05_under.png",
+        "color": "#7C3AED",
+        "item_post_ids": []
+      }
+    ],
+    "pinned_post_ids": [
+      "2026-12-30_one_min_cardnews_ep01",
+      "2026-12-30_one_min_short_ep01",
+      "2026-12-31_one_min_toon_ep01"
+    ]
+  },
+  "series": [
+    {
+      "id": "issue",
+      "num": "01",
+      "name": "이슈 3줄",
+      "short": "이슈 3줄",
+      "color": "#E23B2E",
+      "icon": "burst",
+      "reference": "1분이슈 · 1분컷 K-이슈 · 1분정리",
+      "tagline": "오늘의 이슈, 핵심 3줄",
+      "youtube_playlist_name": "1분한입 | 이슈 3줄",
+      "youtube_playlist_id": "PLe3FDcBijZzc",
+      "ig_highlight": "이슈 3줄",
+      "default_hashtags": [
+        "#1분한입",
+        "#이슈3줄",
+        "#오늘이슈",
+        "#뉴스요약",
+        "#시사상식"
+      ],
+      "youtube_playlist_url": "https://www.youtube.com/playlist?list=PLe3FDcBijZzc",
+      "youtube_playlist_privacy": "public"
+    },
+    {
+      "id": "common",
+      "num": "02",
+      "name": "상식 리셋",
+      "short": "상식 리셋",
+      "color": "#1E9E6A",
+      "icon": "bulb",
+      "reference": "1분상식(장르) · 딱1분 · 1분각",
+      "tagline": "오해와 진실, 딱 1분",
+      "youtube_playlist_name": "1분한입 | 상식 리셋",
+      "youtube_playlist_id": "PLZsoPXpG1cnM",
+      "ig_highlight": "상식 리셋",
+      "default_hashtags": [
+        "#1분한입",
+        "#상식리셋",
+        "#오해와진실",
+        "#생활상식",
+        "#상식"
+      ],
+      "youtube_playlist_url": "https://www.youtube.com/playlist?list=PLZsoPXpG1cnM",
+      "youtube_playlist_privacy": "public"
+    },
+    {
+      "id": "science",
+      "num": "03",
+      "name": "사이언스 드롭",
+      "short": "사이언스 드롭",
+      "color": "#2563EB",
+      "icon": "atom",
+      "reference": "1분과학 · 1분미만 · 과학드림",
+      "tagline": "세상이 돌아가는 원리",
+      "youtube_playlist_name": "1분한입 | 사이언스 드롭",
+      "youtube_playlist_id": "PLEJQNPna9p_Y",
+      "ig_highlight": "사이언스 드롭",
+      "default_hashtags": [
+        "#1분한입",
+        "#사이언스드롭",
+        "#과학",
+        "#과학상식",
+        "#지식"
+      ],
+      "youtube_playlist_url": "https://www.youtube.com/playlist?list=PLEJQNPna9p_Y",
+      "youtube_playlist_privacy": "public"
+    },
+    {
+      "id": "history",
+      "num": "04",
+      "name": "역사 반전",
+      "short": "역사 반전",
+      "color": "#B7791F",
+      "icon": "column",
+      "reference": "1분역사(장르) · 팩스토리 · 별별역사",
+      "tagline": "교과서에 없는 반전 한 컷",
+      "youtube_playlist_name": "1분한입 | 역사 반전",
+      "youtube_playlist_id": "PLIg6c75O3nY8",
+      "ig_highlight": "역사 반전",
+      "default_hashtags": [
+        "#1분한입",
+        "#역사반전",
+        "#역사",
+        "#세계사",
+        "#역사툰"
+      ],
+      "youtube_playlist_url": "https://www.youtube.com/playlist?list=PLIg6c75O3nY8",
+      "youtube_playlist_privacy": "public"
+    },
+    {
+      "id": "under",
+      "num": "05",
+      "name": "59초 팩트",
+      "short": "59초 팩트",
+      "color": "#7C3AED",
+      "icon": "bolt",
+      "reference": "1분미만 · 1분만 · 1분각 · 1분순삭",
+      "tagline": "50초 미만 초고속 팩트",
+      "youtube_playlist_name": "1분한입 | 59초 팩트",
+      "youtube_playlist_id": "PLWBAJESkjK1E",
+      "ig_highlight": "59초 팩트",
+      "default_hashtags": [
+        "#1분한입",
+        "#59초팩트",
+        "#팩트",
+        "#호기심",
+        "#지식"
+      ],
+      "youtube_playlist_url": "https://www.youtube.com/playlist?list=PLWBAJESkjK1E",
+      "youtube_playlist_privacy": "public"
+    }
+  ],
+  "posts": [
+    {
+      "post_id": "2026-12-30_one_min_cardnews_ep01",
+      "format": "cardnews",
+      "platforms": [
+        "instagram"
+      ],
+      "series": "사이언스 드롭",
+      "series_id": "science",
+      "episode": "EP.01",
+      "post_at_kst": "2026-12-30T12:30:00+09:00",
+      "title": "하품은 왜 옮을까?",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/cardnews/cardnews_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/cardnews/cardnews_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/cardnews/cardnews_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/cardnews/cardnews_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/cardnews/cardnews_05.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/cardnews/cardnews_06.png"
+      ],
+      "dimensions": "1080x1350",
+      "caption": "하품은 왜 옮을까? — 보는 것만으로 따라 나오는 하품의 진짜 이유\n\n성인이 남의 하품을 보면 따라 하는 비율은 약 45~60%.\n가장 유력한 설명은 ‘뇌 냉각’ — 이마에 차가운 팩을 대면 전염성 하품이 9%로 줄고, 코로만 숨 쉬면 0%였어요.\n개도 옮습니다: 사람 하품을 본 개 29마리 중 21마리(72%).\n아직 ‘완전한 정답’은 아니지만, 다음에 따라 나오는 하품은 뇌가 살짝 열을 식히려는 신호일지도요.\n\n저장해 두고 궁금할 때 꺼내 보세요. 팔로우 @basementzero\n출처: Gallup & Gallup (2007) · Joly-Mascheroni et al. (2008) · Norscia & Palagi (2011)",
+      "hashtags": [
+        "#1분한입",
+        "#사이언스드롭",
+        "#하품",
+        "#뇌",
+        "#과학상식"
+      ],
+      "first_comment": "지금 하품 나왔죠? 😅 이 카드뉴스에서 처음 안 사실이 있다면 댓글로 알려주세요. 출처는 마지막 장에 있어요.",
+      "alt_text": "크림색 종이 바탕에 ‘하품은 왜 옮을까?’가 적힌 사이언스 드롭 카드뉴스 표지. 이어지는 5장에서 성인 45~60%·개 72% 막대그래프, 뇌 냉각 실험(차가운 팩 9% vs 따뜻한·상온 41%), 친밀도 순 전염(가족>친구>지인>낯선 사람), 5세 미만은 영상 속 하품에 둔감하다는 설명, 저장·팔로우 CTA와 출처를 담았다.",
+      "sources": [
+        "Gallup & Gallup, Yawning as a Brain Cooling Mechanism, Evolutionary Psychology 5(1) (2007)",
+        "Joly-Mascheroni, Senju & Shepherd, Dogs catch human yawns, Biology Letters 4(5) (2008)",
+        "Norscia & Palagi, Yawn Contagion and Empathy in Homo sapiens, PLoS ONE 6(12) (2011)"
+      ],
+      "fact_check": {
+        "checked_on": "2026-12-28",
+        "primary_sources": 3,
+        "cross_checked": true,
+        "medical_claim": false
+      },
+      "media_version": "v2_anim"
+    },
+    {
+      "post_id": "2026-12-30_one_min_short_ep01",
+      "format": "short",
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "series": "사이언스 드롭",
+      "series_id": "science",
+      "episode": "EP.01",
+      "post_at_kst": "2026-12-30T18:30:00+09:00",
+      "title": "하품은 왜 옮을까? (뇌가 식는 중)",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/video/video_ep01_v2_anim.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/video/video_cover.png",
+      "duration_sec": 27.625,
+      "dimensions": "1080x1920",
+      "fps": 24,
+      "audio": "tts_narration",
+      "caption": "방금, 하품 나왔죠? 😅\n\n성인이 남의 하품을 보면 따라 하는 비율은 약 45~60%.\n가장 유력한 설명은 ‘뇌 냉각’ — 이마에 차가운 팩을 대면 전염성 하품이 9%로 줄고, 코로만 숨 쉬면 0%였어요.\n개도 사람 하품을 따라 합니다 (29마리 중 21마리, 72%).\n영상 속 하품은 5세 미만에게 거의 옮지 않지만, 실제 사람이 앞에서 하품하면 4세도 35%가 따라 해요.\n\n아직 완전한 정답은 아니지만, 다음에 따라 나오는 하품은 뇌가 살짝 열을 식히려는 신호일지도요.\n저장해 두고 궁금할 때 다시 보세요. 팔로우 @basementzero\n\n출처: Gallup & Gallup (2007) · Joly-Mascheroni et al. (2008) · Norscia & Palagi (2011) · Millen & Anderson (2011)",
+      "hashtags": [
+        "#1분한입",
+        "#사이언스드롭",
+        "#하품",
+        "#뇌",
+        "#과학상식"
+      ],
+      "first_comment": "지금 하품 나왔죠? 😅 이 영상 보다가 따라 하셨다면 댓글에 ‘하암’ 한 번만 남겨주세요. 출처는 캡션에 있어요.",
+      "alt_text": "9:16 세로 애니메이션 영상(2D 일러스트, 한국어 TTS 내레이션). 호스트 ‘한입이’와 여성이 나란히 하품하는 “방금, 하품 나왔죠?” 훅으로 시작해 성인 45~60% 전염률, 뇌 냉각 실험(차가운 팩 9% vs 따뜻한·상온 41%, 코호흡 0%), 개 29마리 중 21마리(72%), 영상 속 하품은 5세 미만에게 거의 옮지 않는다는 설명, 저장·팔로우 @basementzero 순서로 넘어가는 27.6초 영상.",
+      "script_url": "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/video/video_ep01_v2_script.md",
+      "youtube": {
+        "title": "1분한입 | 하품은 왜 옮을까? (뇌가 식는 중) #Shorts",
+        "description": "[1분한입 · 사이언스 드롭 EP.01] 방금 하품 나왔죠? 그거, 옮은 겁니다.\n\n· 성인의 약 45~60%가 남의 하품을 보면 따라 한다는 보고\n· 가장 유력한 가설은 ‘뇌 냉각’: 차가운 팩 4°C → 9%, 따뜻한·상온 팩 → 41%, 코로만 숨 쉬면 0%\n· 개도 옮는다: 사람 하품을 본 개 29마리 중 21마리(72%)\n· 영상 속 하품은 5세 미만에게 거의 옮지 않음 (실제 사람이 하면 4세도 35%)\n\n출처: Gallup & Gallup, Evolutionary Psychology 5(1) (2007) · Joly-Mascheroni et al., Biology Letters 4(5) (2008) · Norscia & Palagi, PLoS ONE 6(12) (2011) · Millen & Anderson (2011) · Helt et al. (2010)\n그림: 1분한입 자체 제작(2D 애니메이션 에디션) · 음성: 자체 TTS\n문의: sanasa.team@gmail.com\n\n#1분한입 #사이언스드롭 #하품 #뇌 #Shorts",
+        "tags": [
+          "1분한입",
+          "사이언스 드롭",
+          "하품",
+          "전염성 하품",
+          "뇌 냉각",
+          "과학",
+          "상식",
+          "Shorts"
+        ],
+        "category": "Education",
+        "playlist_name": "1분한입 | 사이언스 드롭",
+        "privacy": "public",
+        "made_for_kids": false,
+        "synthetic_content_disclosure": false,
+        "pinned_comment": "지금 하품 나왔죠? 😅 출처는 설명란에 있어요.",
+        "playlist_id": "PLEJQNPna9p_Y",
+        "playlist_url": "https://www.youtube.com/playlist?list=PLEJQNPna9p_Y"
+      },
+      "media_version": "v2_anim",
+      "audio_note": "한국어 TTS 내레이션 6줄 + 합성 SFX 포함 (무음 아님). muse가 트렌드 오디오를 덧붙이지 않고 이 소리 그대로 올린다."
+    },
+    {
+      "post_id": "2026-12-31_one_min_toon_ep01",
+      "format": "toon",
+      "platforms": [
+        "instagram"
+      ],
+      "series": "역사 반전",
+      "series_id": "history",
+      "episode": "EP.01",
+      "post_at_kst": "2026-12-31T12:30:00+09:00",
+      "title": "20년만 쓰고 철거될 뻔한 에펠탑을 살린 '안테나'",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/one_min/ep01/toon/toon_ep01_v2.png"
+      ],
+      "dimensions": "1080x1350",
+      "caption": "20년만 쓰고 철거될 뻔한 에펠탑을 살린 건 ‘안테나’\n\n1889년 파리 만국박람회를 위해 지은 300m 철탑. 파리시와 20년 사용 계약이라 1910년 반환 예정이었어요.\n그런데 1898년, 탑 꼭대기에서 판테온까지 4km 무선 전신 성공! 1903년 군이 안테나를 세우고 1908년엔 6,000km 통신까지.\n철거 대신 사용권이 70년 연장됐습니다. 지금은 프랑스의 상징.\n\n출처: toureiffel.paris 공식 · Le Temps 1887 (대사·그림은 재구성)\n저장하고 다음 ‘역사 반전’도 기다려 주세요. 팔로우 @basementzero",
+      "hashtags": [
+        "#1분한입",
+        "#역사반전",
+        "#에펠탑",
+        "#역사툰",
+        "#세계사"
+      ],
+      "first_comment": "에펠탑이 임시 건물이었다는 거, 알고 계셨나요? 😲 다음 ‘역사 반전’으로 다뤘으면 하는 사건을 댓글로 남겨주세요.",
+      "alt_text": "골드색 배지 ‘역사 반전’이 붙은 4컷 정보툰. 1컷 1889년 파리 만국박람회에 세워진 에펠탑과 항의하는 시민, 2컷 ‘20년만 쓰고 철거하니까요’라는 에펠, 3컷 1898~1903년 무선 전신과 안테나, 4컷 ‘철거 취소’ 도장과 1908년 6,000km 통신·1910년 사용 연장 설명.",
+      "sources": [
+        "Tour Eiffel official — The Eiffel Tower and science / Why was the Eiffel Tower kept? / The artists who protested the Eiffel Tower",
+        "Le Temps (1887) protest letter — tour eiffel official 재인용"
+      ],
+      "fact_check": {
+        "checked_on": "2026-12-28",
+        "primary_sources": 1,
+        "cross_checked": true,
+        "dialogue_reconstructed": true
+      },
+      "media_version": "v2_anim"
+    }
+  ]
+}
