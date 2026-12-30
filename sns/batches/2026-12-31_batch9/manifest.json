@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "2026-12-31_batch9",
+  "generated_at": "2026-12-31T07:45:00+09:00",
+  "timezone": "Asia/Seoul",
+  "base_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9",
+  "guide_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/MUSE_UPLOAD_GUIDE.md",
+  "research_sources_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/research_sources.md",
+  "ttl_hint_seconds": 1800,
+  "notes": "Muse가 이 manifest를 읽어 post_at_kst(Asia/Seoul) 시각에 게시한다. format=carousel이면 images 순서대로 slide_01→slide_05 업로드. format=reel이면 video_url을 업로드하고 cover_image를 커버로 지정(무음 mp4, 현장에서 오디오 추가 가능). 게시 직후 first_comment를 첫 댓글로 등록. threads는 최상위 threads 배열(기존 51 + 신규 6 = 57개)과 각 배치 슬롯1(carousel) 항목에만 있으니 post_id 기준으로 한 번만 게시한다(중복 게시 금지). threads 각 항목은 해당 계정 Threads에 text를 그대로 텍스트 포스트로 게시(인스타 캡션 복붙 금지, 미디어 첨부 없음).",
+  "cadence_rule": "매일 계정당 2개(하루 총 6개): 슬롯1 캐러셀 = 오전/점심, 슬롯2 릴스 = 저녁. 같은 시각 일괄 게시 금지(계정 간 최소 30분 간격).",
+  "accounts": [
+    {
+      "account": "berakio.kr",
+      "handle": "@berakio.kr",
+      "series": "사장님 자동화 노트 · 09",
+      "focus": "소상공인·1인 창업자 업무 자동화 (오렌지씨 / BERAKIO)",
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/"
+    },
+    {
+      "account": "sanasa.team",
+      "handle": "@sanasa.team",
+      "series": "GOOD MORNING · VOL.5",
+      "focus": "청년 아침습관 캠페인 굿무닝 시즌5 (무무연구소 × 사나사)",
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/"
+    },
+    {
+      "account": "basementzerob0",
+      "handle": "@basementzerob0",
+      "series": "연애 문장 처방 · 09",
+      "focus": "연애·썸·부부 소통 문장 (오렌지씨)",
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/"
+    }
+  ],
+  "posts": [
+    {
+      "post_id": "2027-01-01_sanasa_carousel_01",
+      "account": "sanasa.team",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2027-01-01T07:30:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/slide_05.png"
+      ],
+      "caption": "굿무닝 시즌 5 · 5일차, 새해 첫 아침이에요. ☀️\n\n새해라고 새로운 걸 또 정하지 않아도 돼요. 어제 하던 ‘아침 한 가지’를 그대로 이어 가면 돼요. 오늘은 평일 10일 중 5일째예요.\n· 활동 기간: 12.28(월)~1.8(금) · 평일 10일 · 온라인\n· 진행 방식: 카카오톡 오픈채팅 + 인증 앱\n· 참가비: 무료 · 완주 선물 없음\n\n5일차 아침은 이렇게 보내요.\n1) 어제 하던 아침 한 가지를 떠올려요. (예: 일어나서 물 한 컵 ※ 예시)\n2) 각자 정한 시간에 그대로 실천해요. (정해진 시간은 없어요)\n3) 카카오톡 오픈채팅방에 사진 한 장 또는 한 줄로 인증해요.\n\n놓친 날이 있어도 괜찮아요. 다음 날 다시 이어 가면 돼요.\n다음 평일 6일차는 1.4(월)이에요. 같은 한 가지를 이어 가요.\n새해 첫 아침은, 한 가지면 돼요.\n문의 sanasa.team@gmail.com\n\n#굿무닝 #무무연구소 #사나사 #아침습관 #청년지원",
+      "first_comment": "오늘은 굿무닝 5일차, 새해 첫 아침이에요 ☀️ 어제 하던 아침 한 가지를 그대로 이어 가면 돼요 — 카카오톡 오픈채팅방에 사진 한 장 또는 한 줄로 올려 주세요.",
+      "alt_text": "종이 바탕에 아침 빛이 드는 침대 옆 물컵 사진과 ‘새해 첫 아침, 새로 정할 건 없어요.’ 큰 글씨가 있는 sanasa.team 표지. 이어지는 4장에서 5일차 아침 3단계, 5일차 자주 묻는 질문 3개, 1.1(금) 5일째 일정과 다음 평일 6일차(1.4 월), ‘새해 첫 결심보다, 오늘 아침 한 가지’ 안내를 담았다.",
+      "threads": [
+        {
+          "post_id": "2027-01-01_sanasa_thread_18",
+          "post_at_kst": "2027-01-01T10:30:00+09:00",
+          "text": "굿무닝 시즌 5, 오늘은 5일차이자 새해 첫 아침이에요 ☀️\n새해라고 새로운 걸 또 정하지 않아도 돼요. 어제 하던 아침 한 가지를 그대로 이어 가면 돼요.\n각자 정한 시간에 실천하고, 카카오톡 오픈채팅방에 사진 한 장 또는 한 줄로 인증해요.\n평일 10일 중 5일째, 다음 평일 6일차는 1.4(월)이에요. 오늘의 한 가지, 댓글로 알려주세요."
+        },
+        {
+          "post_id": "2027-01-01_sanasa_thread_19",
+          "post_at_kst": "2027-01-01T16:30:00+09:00",
+          "text": "굿무닝 5일차, 새해 첫 아침 보내는 법.\n① 어제 하던 아침 한 가지 그대로 ② 각자 편한 시간에 실천 — 예: 물 한 컵, 커튼 열기 (※ 예시) ③ 카카오톡 오픈채팅방에 사진 한 장 또는 한 줄.\n활동 기간은 12.28(월)~1.8(금) 평일 10일이에요 ☀️ 새해 결심은 거창해도 금세 흐려져요. 이미 하던 한 가지가 오래가요."
+        }
+      ]
+    },
+    {
+      "post_id": "2027-01-01_berakio_carousel_01",
+      "account": "berakio.kr",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2027-01-01T12:00:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/slide_05.png"
+      ],
+      "caption": "AI에게 일을 맡길 때 꼭 남기는 세 가지 — 규칙 · 예시 · 확인. (사장님 자동화 노트 · 09)\n\n새해 첫 업무를 AI에게 맡기기 전에 적어 두면 좋은 세 칸이에요.\n① 규칙 — 무엇을, 어떤 형식으로, 무엇은 빼고. 예) “아래 표에 있는 가격·시간만 써서 3문장 답장.”\n② 예시 — 원하는 답 한 줄, 피할 답 한 줄. 예) “안녕하세요, ○○입니다. 문의하신 수업료는 회당 30,000원이에요.” (※ 가상 예시)\n③ 확인 — 내보내기 전에 사람이 볼 기준. 숫자·날짜·이름은 표와 대조하고, 모르는 값은 ‘확인 필요’로 표시하게 해요.\n\n처음 1~2주는 초안 → 확인 → 발송 순서 그대로.\n세금 신고·환불 승인·계약 확정·개인정보 전송은 처음부터 AI에게 맡기지 않아요.\n확정·약속은 사람이 해요.\n\n오늘 밤, 하루 업무 하나에 이 세 칸을 적어 보세요.\n댓글에 ‘내 업무 하나’만 남겨주세요. 예) “예약 문의 답장을 AI에게 맡기고 싶어요.”\n7일 구축 신청은 프로필 1번 신청서에서. 오렌지씨는 작은 가게·1인 사업자를 위한 웹사이트·앱·업무 자동화를 만들고 운영까지 맡습니다. 초기 제작비 0원, 운영·유지보수만 월 구독.\n\n#소상공인 #자영업자 #업무자동화 #1인사업자 #오렌지씨",
+      "first_comment": "AI에게 맡길 때 남길 세 가지 — 규칙·예시·확인. 댓글에 ‘내 업무 하나’ 남겨주시면 자동화 가능한지 답글로 정리해 드려요. 7일 구축 신청은 프로필 1번 신청서.",
+      "alt_text": "검정 바탕에 앰버 강조 글씨로 ‘AI에게 맡길 때, 남길 건 세 가지.’가 적힌 berakio.kr 표지. 이어지는 4장에서 규칙·예시·확인 3요소, ‘답장 써 줘’ 나쁜 예와 좋은 예 비교, 내보내기 전에 사람이 보는 3곳, 댓글 ‘내 업무 하나’ CTA와 프로필 1번 신청서 안내를 담았다.",
+      "threads": [
+        {
+          "post_id": "2027-01-01_berakio_thread_18",
+          "post_at_kst": "2027-01-01T11:30:00+09:00",
+          "text": "소신발언: AI에게 일을 맡길 때 남길 건 세 가지예요 — 규칙, 예시, 확인.\n‘고객 문의에 답장 써 줘’처럼 맡기면 매번 다른 답이 나와요. 무엇을 어떤 형식으로 쓸지(규칙), 원하는 답 한 줄(예시), 내보내기 전에 사람이 볼 것(확인)을 같이 적어 주세요.\n새해 첫 업무 하나에 이 세 칸만 적어 두면 돼요."
+        },
+        {
+          "post_id": "2027-01-01_berakio_thread_19",
+          "post_at_kst": "2027-01-01T20:30:00+09:00",
+          "text": "새해 첫 업무, AI에게 맡기기 전에 적어 둘 세 칸. (※ 가상 예시)\n[규칙] 예약 문의 답장은 3문장 이내, 아래 표에 있는 가격·시간만 사용.\n[예시] “안녕하세요, ○○입니다. 문의하신 수업료는 회당 30,000원이에요.”\n[확인] 확정·환불·계약은 사람이 확인, 모르는 값은 ‘확인 필요’로 표시.\n세금 신고·환불 승인·계약 확정·개인정보 전송은 처음부터 맡기지 않아요."
+        }
+      ]
+    },
+    {
+      "post_id": "2027-01-01_basement_carousel_01",
+      "account": "basementzerob0",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2027-01-01T12:30:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/slide_05.png"
+      ],
+      "caption": "새해엔, 미워지지 않는 거절 한마디 — 선 긋는 말 3개.\n\n01 경계는 벽이 아니에요.\n“나는 여기까지는 편하고, 그 너머는 어려워.”라고 알려 주는 문이에요.\n거절은 부탁 하나를 거절하는 것이지, 그 사람을 거부하는 게 아니에요.\n\n02 상황별 선 긋는 말 3개\n· 부탁을 거절할 때 — “이번엔 어려워요. 초대해 줘서 고마워요.”\n· 사적인 질문을 받았을 때 — “그건 말하고 싶지 않아요. 다른 얘기해요.”\n· 돈·부탁이 부담될 때 — “미안, 이번엔 돈 거래는 어려워요.”\n\n03 이 말은 거절을 취소해요\n“좀 생각해 볼게.” · “바빠서 안 될 것 같아…” · 반복되는 “미안해”.\n같은 부탁이 다시 오면 새 이유를 만들지 말고, 같은 문장을 차분하게 한 번 더 말해요.\n\n이유는 한 줄, 사과는 한 번. 명확한 것이 가장 다정한 거예요.\n댓글에 ‘문장’ 두 글자만 남겨주시면, 새해에 쓸 거절·부탁 문장 10개를 DM으로 보내드려요.\n(전자책 《상황별 문장 30개》 17,000원 · 1:1 연애 고민 상담 20분 19,000원부터 — 프로필 링크)\n\n#연애상담 #연애문장 #경계 #소통 #오렌지씨",
+      "first_comment": "‘문장’ 남겨주시면 새해에 쓸 거절·부탁 문장을 골라 DM으로 보내드려요. 지금 가장 부담스러운 부탁 하나를 한 줄로 적어주시면 DM에서 이어서 봐드릴게요.",
+      "alt_text": "세이지 바탕에 딥그린 명조와 감귤색 강조로 ‘새해엔, 미워지지 않는 거절 한마디.’가 적힌 basementzerob0 표지. 이어지는 4장에서 경계는 벽이 아니라 문이라는 설명, 상황별 선 긋는 말 3개, 거절을 취소하는 말, 댓글 ‘문장’ CTA를 담았다.",
+      "threads": [
+        {
+          "post_id": "2027-01-01_basement_thread_18",
+          "post_at_kst": "2027-01-01T14:00:00+09:00",
+          "text": "새해 첫날, 올해는 꼭 바꾸고 싶은 ‘잘 못 하는 거절’이 있나요?\n① 자주 오는 부탁 ② 거절할 때 자주 쓰는 말 ③ 거절한 뒤에 남는 기분.\n댓글에 지금 가장 부담스러운 부탁 하나만 남겨주시면, 미워지지 않는 거절 문장으로 다듬어 드릴게요."
+        },
+        {
+          "post_id": "2027-01-01_basement_thread_19",
+          "post_at_kst": "2027-01-01T18:30:00+09:00",
+          "text": "새해 첫 거절, 오늘 꺼낼 한 문장.\n“초대해 줘서 고마워. 그런데 이번엔 어려워. 다음에 내가 먼저 연락할게.”\n이해 한 줄, 거절 한 줄, 관계 한 줄. 이유는 길게 붙이지 않아요.\n같은 부탁이 다시 오면 새 이유를 만들지 말고, 같은 문장을 차분하게 한 번 더 말해요."
+        }
+      ]
+    },
+    {
+      "post_id": "2027-01-01_sanasa_reel_01",
+      "account": "sanasa.team",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2027-01-01T19:00:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/reel_cover.png"
+      ],
+      "duration_sec": 13.1,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "굿무닝 시즌 5 · 5일차, 새해 첫 아침이에요. ☀️\n\n새해라고 결심을 더하지 않아요. 어제 하던 한 가지를 그대로 이어 가면 돼요.\n각자 정한 시간에 실천하고, 카카오톡 오픈채팅방에 사진 한 장 또는 한 줄로 인증해요.\n· 활동 기간: 12.28(월)~1.8(금) · 평일 10일 · 온라인\n· 참가비: 무료 · 완주 선물 없음\n\n놓친 날이 있어도 괜찮아요. 다음 날 다시 이어 가면 돼요.\n다음 평일 6일차는 1.4(월)이에요.\n문의 sanasa.team@gmail.com\n\n#굿무닝 #무무연구소 #사나사 #아침습관 #청년지원",
+      "first_comment": "오늘은 굿무닝 5일차, 새해 첫 아침이에요 ☀️ 어제 하던 아침 한 가지를 그대로 이어 가면 돼요 — 카카오톡 오픈채팅방에 사진 한 장 또는 한 줄로 올려 주세요.",
+      "alt_text": "9:16 세로 영상. 아침 물컵 사진과 ‘새해 첫 아침, 새로 정할 건 없어요.’ 훅으로 시작해, ‘어제 하던 한 가지를 그대로 이어 가요’, ‘각자 정한 시간에 아침 한 가지를 카톡방에 한 줄’, 짙은 초록 화면의 ‘새해 첫 아침도 이어 가면 돼요’, ‘새해 첫 아침은, 한 가지면 돼요’ 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.7s",
+          "visual": "아침 물컵 사진 풀블리드 + 위쪽 종이색 그라디언트",
+          "text": "새해 첫 아침, 새로 정할 건 없어요. / 굿무닝 시즌 5 · 5일차 · 1.1(금) / 12.28(월)~1.8(금) · 평일 10일 · 온라인 · 무료 / 어제 하던 아침 한 가지, 오늘도 그대로."
+        },
+        {
+          "cut": 2,
+          "t": "2.7–5.1s",
+          "visual": "종이색 워시 + 큰 명조 3행",
+          "text": "새해라고 결심을 더하지 않아요. / 어제 하던 한 가지를 그대로 이어 가요. / 굿무닝의 약속 — 놓친 날이 있어도 괜찮아요. 다음 날 다시 이어 가면 돼요."
+        },
+        {
+          "cut": 3,
+          "t": "5.1–7.6s",
+          "visual": "종이색 워시 + 큰 명조 3행",
+          "text": "오늘 아침, 이렇게. / 각자 정한 시간에 아침 한 가지를 카톡방에 한 줄. / 사진 한 장 또는 한 줄. 정해진 시간은 없어요."
+        },
+        {
+          "cut": 4,
+          "t": "7.6–10.3s",
+          "visual": "짙은 초록 풀스크린",
+          "text": "5일차 아침 · 새해 첫 아침도 이어 가면 돼요. / 평일 10일 · 12.28(월)~1.8(금) / 다음 평일 6일차는 1.4(월)이에요."
+        },
+        {
+          "cut": 5,
+          "t": "10.3–13.1s",
+          "visual": "물컵 사진 + 종이색 그라디언트",
+          "text": "새해 첫 아침은, 한 가지면 돼요. / 문의 sanasa.team@gmail.com / @sanasa.team"
+        }
+      ],
+      "threads": []
+    },
+    {
+      "post_id": "2027-01-01_berakio_reel_01",
+      "account": "berakio.kr",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2027-01-01T19:30:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/reel_cover.png"
+      ],
+      "duration_sec": 13.2,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "AI에게 일을 맡길 때 꼭 남기는 세 가지 — 규칙 · 예시 · 확인.\n\n✗ “고객 문의에 답장 써 줘.” — 규칙·예시·확인이 없으면 매번 다른 답이 나와요.\n✓ 규칙: 무엇을, 어떤 형식으로, 무엇은 빼고.\n✓ 예시: 원하는 답 하나, 피할 답 하나.\n✓ 확인: 내보내기 전에 사람이 볼 기준. 모르는 값은 ‘확인 필요’로 표시.\n\n무엇이 ‘좋은 답’인지 한두 문장으로 못 적으면 AI도 맞히지 못해요.\n※ 숫자·날짜·확정은 사람이 확인. 세금 신고·환불 승인·계약 확정·개인정보 전송은 처음부터 맡기지 않아요.\n\n댓글에 ‘내 업무 하나’만 적어주세요. 7일 구축 신청은 프로필 1번 신청서.\n· 초기 제작비 0원 · 운영·유지보수만 월 구독\n\n#소상공인 #자영업자 #업무자동화 #1인사업자 #오렌지씨",
+      "first_comment": "AI에게 맡길 때 남길 세 가지 — 규칙·예시·확인. 댓글에 ‘내 업무 하나’ 남겨주시면 자동화 가능한지 답글로 정리해 드려요. 7일 구축 신청은 프로필 1번 신청서.",
+      "alt_text": "9:16 세로 영상. 검정 화면에 ‘AI에게 맡길 때 남길 건 세 가지.’ 훅으로 시작해, ✗ ‘고객 문의에 답장 써 줘’, ✓ 규칙·예시·확인 3가지, ‘좋은 답을 한두 문장으로 못 적으면 AI도 못 맞혀요’, ‘댓글에 내 업무 하나’ CTA 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.7s",
+          "visual": "짙은 검정 풀스크린 + 앰버 글로우",
+          "text": "AI에게 맡길 때, 남길 건 세 가지. / 규칙 · 예시 · 확인 — 새해 첫 업무를 AI에게 맡기기 전에 적어 두세요."
+        },
+        {
+          "cut": 2,
+          "t": "2.7–5.1s",
+          "visual": "검정 바탕 카드, ✗ 흔히 하는 말",
+          "text": "✗ “고객 문의에 답장 써 줘.” / 규칙·예시·확인이 없으면 매번 다른 답이 나와요. 고쳐 달라고 다시 말하게 돼요."
+        },
+        {
+          "cut": 3,
+          "t": "5.1–7.9s",
+          "visual": "앰버 체크, ✓ AI에게 남기는 3가지",
+          "text": "01 규칙 — 무엇을, 어떤 형식으로 / 02 예시 — 원하는 답 하나 / 03 확인 — 사람이 볼 기준 / ※ 숫자·날짜·확정은 사람이 확인"
+        },
+        {
+          "cut": 4,
+          "t": "7.9–10.4s",
+          "visual": "짙은 검정 풀스크린 + 큰 문장",
+          "text": "무엇이 좋은 답인지 한두 문장으로 못 적으면 AI도 못 맞혀요. / 규칙 한 줄, 예시 한 줄, 확인 한 줄. 오늘 밤 업무 하나에만 적어 보세요."
+        },
+        {
+          "cut": 5,
+          "t": "10.4–13.2s",
+          "visual": "짙은 검정 풀스크린 + 앰버 CTA",
+          "text": "댓글에 ‘내 업무 하나’만 적어주세요. / 세 칸을 적어 두면 내일 바로 시작해요. 7일 구축 신청은 프로필 1번 신청서. / @berakio.kr · 프로필 1번 신청서 / 초기 제작비 0원 · 운영·유지보수만 월 구독"
+        }
+      ],
+      "threads": []
+    },
+    {
+      "post_id": "2027-01-01_basement_reel_01",
+      "account": "basementzerob0",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2027-01-01T21:00:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/reel_cover.png"
+      ],
+      "duration_sec": 13.3,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "새해엔, 미워지지 않는 거절 한마디 — 선 긋는 말 3개.\n\n✗ “좀 생각해 볼게…” — 거절을 미루면 다시 물어봐요.\n✓ “이번엔 어려워. 초대해 줘서 고마워.” — 이해 한 줄, 거절 한 줄.\n\n경계는 벽이 아니라 문이에요. 어디까지 괜찮은지 알려 주면, 상대도 나를 대하는 법을 배워요.\n\n댓글에 ‘문장’ 두 글자만 남기면, 새해에 쓸 거절·부탁 문장 10개를 DM으로 보내드려요.\n《상황별 문장 30개》 · 1:1 상담은 프로필 링크\n\n#연애상담 #연애문장 #경계 #소통 #오렌지씨",
+      "first_comment": "‘문장’ 남겨주시면 새해에 쓸 거절·부탁 문장을 골라 DM으로 보내드려요. 지금 가장 부담스러운 부탁 하나를 한 줄로 적어주시면 DM에서 이어서 봐드릴게요.",
+      "alt_text": "9:16 세로 영상. 세이지 화면에 ‘새해엔 미워지지 않는 거절 한마디.’ 훅으로 시작해, ✗ ‘좀 생각해 볼게…’, ✓ ‘이번엔 어려워. 초대해 줘서 고마워.’, ‘경계는 벽이 아니라 문이에요’, ‘댓글에 문장 → 무료 문장 10개 DM’ 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.8s",
+          "visual": "세이지 풀스크린 + 명조 큰 문장",
+          "text": "새해엔, 미워지지 않는 거절 한마디. / 1월 1일부터 ‘안 된다’고 말해도 괜찮아요. 관계가 끊기지 않는 선 긋는 말 3개."
+        },
+        {
+          "cut": 2,
+          "t": "2.8–5.2s",
+          "visual": "세이지 바탕 흰 카드, ✗ 흔히 하는 말",
+          "text": "✗ “좀 생각해 볼게…” / 거절을 미루면, 상대는 다시 물어봐요."
+        },
+        {
+          "cut": 3,
+          "t": "5.2–8.0s",
+          "visual": "세이지 바탕 딥그린 카드, ✓ 이렇게 말해요",
+          "text": "✓ “이번엔 어려워. 초대해 줘서 고마워.” / 이해 한 줄 + 거절 한 줄."
+        },
+        {
+          "cut": 4,
+          "t": "8.0–10.5s",
+          "visual": "세이지 풀스크린 + 큰 문장",
+          "text": "경계는 벽이 아니라 문이에요. / 어디까지 괜찮은지 알려 주면, 상대도 나를 대하는 법을 배워요."
+        },
+        {
+          "cut": 5,
+          "t": "10.5–13.3s",
+          "visual": "세이지 풀스크린 + CTA",
+          "text": "댓글에 ‘문장’ → 무료 문장 10개 DM / @basementzerob0 / 《상황별 문장 30개》 · 1:1 상담은 프로필 링크"
+        }
+      ],
+      "threads": []
+    }
+  ],
+  "threads": [
+    {
+      "post_id": "2027-01-01_sanasa_thread_18",
+      "account": "sanasa.team",
+      "kind": "참여 안내",
+      "post_at_kst": "2027-01-01T10:30:00+09:00",
+      "text": "굿무닝 시즌 5, 오늘은 5일차이자 새해 첫 아침이에요 ☀️\n새해라고 새로운 걸 또 정하지 않아도 돼요. 어제 하던 아침 한 가지를 그대로 이어 가면 돼요.\n각자 정한 시간에 실천하고, 카카오톡 오픈채팅방에 사진 한 장 또는 한 줄로 인증해요.\n평일 10일 중 5일째, 다음 평일 6일차는 1.4(월)이에요. 오늘의 한 가지, 댓글로 알려주세요."
+    },
+    {
+      "post_id": "2027-01-01_sanasa_thread_19",
+      "account": "sanasa.team",
+      "kind": "실전 팁",
+      "post_at_kst": "2027-01-01T16:30:00+09:00",
+      "text": "굿무닝 5일차, 새해 첫 아침 보내는 법.\n① 어제 하던 아침 한 가지 그대로 ② 각자 편한 시간에 실천 — 예: 물 한 컵, 커튼 열기 (※ 예시) ③ 카카오톡 오픈채팅방에 사진 한 장 또는 한 줄.\n활동 기간은 12.28(월)~1.8(금) 평일 10일이에요 ☀️ 새해 결심은 거창해도 금세 흐려져요. 이미 하던 한 가지가 오래가요."
+    },
+    {
+      "post_id": "2027-01-01_berakio_thread_18",
+      "account": "berakio.kr",
+      "kind": "소신발언",
+      "post_at_kst": "2027-01-01T11:30:00+09:00",
+      "text": "소신발언: AI에게 일을 맡길 때 남길 건 세 가지예요 — 규칙, 예시, 확인.\n‘고객 문의에 답장 써 줘’처럼 맡기면 매번 다른 답이 나와요. 무엇을 어떤 형식으로 쓸지(규칙), 원하는 답 한 줄(예시), 내보내기 전에 사람이 볼 것(확인)을 같이 적어 주세요.\n새해 첫 업무 하나에 이 세 칸만 적어 두면 돼요."
+    },
+    {
+      "post_id": "2027-01-01_berakio_thread_19",
+      "account": "berakio.kr",
+      "kind": "실전 팁",
+      "post_at_kst": "2027-01-01T20:30:00+09:00",
+      "text": "새해 첫 업무, AI에게 맡기기 전에 적어 둘 세 칸. (※ 가상 예시)\n[규칙] 예약 문의 답장은 3문장 이내, 아래 표에 있는 가격·시간만 사용.\n[예시] “안녕하세요, ○○입니다. 문의하신 수업료는 회당 30,000원이에요.”\n[확인] 확정·환불·계약은 사람이 확인, 모르는 값은 ‘확인 필요’로 표시.\n세금 신고·환불 승인·계약 확정·개인정보 전송은 처음부터 맡기지 않아요."
+    },
+    {
+      "post_id": "2027-01-01_basement_thread_18",
+      "account": "basementzerob0",
+      "kind": "댓글 유도 질문",
+      "post_at_kst": "2027-01-01T14:00:00+09:00",
+      "text": "새해 첫날, 올해는 꼭 바꾸고 싶은 ‘잘 못 하는 거절’이 있나요?\n① 자주 오는 부탁 ② 거절할 때 자주 쓰는 말 ③ 거절한 뒤에 남는 기분.\n댓글에 지금 가장 부담스러운 부탁 하나만 남겨주시면, 미워지지 않는 거절 문장으로 다듬어 드릴게요."
+    },
+    {
+      "post_id": "2027-01-01_basement_thread_19",
+      "account": "basementzerob0",
+      "kind": "실전 문장",
+      "post_at_kst": "2027-01-01T18:30:00+09:00",
+      "text": "새해 첫 거절, 오늘 꺼낼 한 문장.\n“초대해 줘서 고마워. 그런데 이번엔 어려워. 다음에 내가 먼저 연락할게.”\n이해 한 줄, 거절 한 줄, 관계 한 줄. 이유는 길게 붙이지 않아요.\n같은 부탁이 다시 오면 새 이유를 만들지 말고, 같은 문장을 차분하게 한 번 더 말해요."
+    }
+  ]
+}
