@@ -1,35 +1,35 @@
 {
   "schema_version": "1.0",
-  "batch_id": "2026-12-31_batch9",
-  "generated_at": "2026-12-31T07:45:00+09:00",
+  "batch_id": "2027-01-01_batch10",
+  "generated_at": "2027-01-01T07:55:00+09:00",
   "timezone": "Asia/Seoul",
-  "base_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9",
-  "guide_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/MUSE_UPLOAD_GUIDE.md",
-  "research_sources_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/research_sources.md",
+  "base_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10",
+  "guide_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/MUSE_UPLOAD_GUIDE.md",
+  "research_sources_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/research_sources.md",
   "ttl_hint_seconds": 1800,
-  "notes": "Muse가 이 manifest를 읽어 post_at_kst(Asia/Seoul) 시각에 게시한다. format=carousel이면 images 순서대로 slide_01→slide_05 업로드. format=reel이면 video_url을 업로드하고 cover_image를 커버로 지정(무음 mp4, 현장에서 오디오 추가 가능). 게시 직후 first_comment를 첫 댓글로 등록. threads는 최상위 threads 배열(기존 51 + 신규 6 = 57개)과 각 배치 슬롯1(carousel) 항목에만 있으니 post_id 기준으로 한 번만 게시한다(중복 게시 금지). threads 각 항목은 해당 계정 Threads에 text를 그대로 텍스트 포스트로 게시(인스타 캡션 복붙 금지, 미디어 첨부 없음).",
+  "notes": "Muse가 이 manifest를 읽어 post_at_kst(Asia/Seoul) 시각에 게시한다. format=carousel이면 images 순서대로 slide_01→slide_05 업로드. format=reel이면 video_url을 업로드하고 cover_image를 커버로 지정(무음 mp4, 현장에서 오디오 추가 가능). 게시 직후 first_comment를 첫 댓글로 등록. threads는 최상위 threads 배열(기존 57 + 신규 6 = 63개)과 각 배치 슬롯1(carousel) 항목에만 있으니 post_id 기준으로 한 번만 게시한다(중복 게시 금지). threads 각 항목은 해당 계정 Threads에 text를 그대로 텍스트 포스트로 게시(인스타 캡션 복붙 금지, 미디어 첨부 없음).",
   "cadence_rule": "매일 계정당 2개(하루 총 6개): 슬롯1 캐러셀 = 오전/점심, 슬롯2 릴스 = 저녁. 같은 시각 일괄 게시 금지(계정 간 최소 30분 간격).",
   "accounts": [
     {
       "account": "berakio.kr",
       "handle": "@berakio.kr",
-      "series": "사장님 자동화 노트 · 09",
+      "series": "사장님 자동화 노트 · 10",
       "focus": "소상공인·1인 창업자 업무 자동화 (오렌지씨 / BERAKIO)",
-      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/berakio/"
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/"
     },
     {
       "account": "sanasa.team",
       "handle": "@sanasa.team",
       "series": "GOOD MORNING · VOL.5",
       "focus": "청년 아침습관 캠페인 굿무닝 시즌5 (무무연구소 × 사나사)",
-      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/sanasa/"
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/"
     },
     {
       "account": "basementzerob0",
       "handle": "@basementzerob0",
-      "series": "연애 문장 처방 · 09",
+      "series": "연애 문장 처방 · 10",
       "focus": "연애·썸·부부 소통 문장 (오렌지씨)",
-      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2026-12-31_batch9/basementzerob0/"
+      "asset_dir": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/"
     }
   ],
   "posts": [
@@ -2263,6 +2263,246 @@
         }
       ],
       "threads": []
+    },
+    {
+      "post_id": "2027-01-02_sanasa_carousel_01",
+      "account": "sanasa.team",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2027-01-02T07:30:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/slide_05.png"
+      ],
+      "caption": "굿무닝 시즌 5 · 첫 주말, 오늘은 쉬어 가는 날이에요. ☀️\n\n굿무닝은 평일 기준이에요. 1.2(토)인 오늘은 활동일이 아니에요. 평일 10일 중 5일을 지났어요.\n· 활동 기간: 12.28(월)~1.8(금) · 평일 10일 · 온라인\n· 진행 방식: 카카오톡 오픈채팅 + 인증 앱\n· 참가비: 무료 · 완주 선물 없음\n\n주말 아침, 이렇게 보내요.\n1) 토요일·일요일은 활동일이 아니에요. 인증 없이 푹 쉬어요.\n2) 아침 한 가지는 마음대로 — 하고 싶으면 해 보셔도 돼요. 인증은 다음 평일부터예요.\n3) 1.4(월) 6일차에 하던 한 가지 그대로 다시 이어 가요.\n\n놓친 날이 있어도 괜찮아요. 다음 날 다시 이어 가면 돼요.\n첫 주말은, 쉬어 가도 돼요.\n문의 sanasa.team@gmail.com\n\n#굿무닝 #무무연구소 #사나사 #아침습관 #청년지원",
+      "first_comment": "오늘은 굿무닝 주말이에요 ☀️ 1.2(토)는 활동일이 아니에요. 다음 평일 6일차는 1.4(월) — 5일차에 하던 아침 한 가지 그대로 다시 이어 가요.",
+      "alt_text": "종이 바탕에 아침 빛이 드는 침대 옆 물컵 사진과 ‘첫 주말, 쉬어 가는 날이에요.’ 큰 글씨가 있는 sanasa.team 표지. 이어지는 4장에서 주말 아침 보내는 법 3가지, 주말에 자주 묻는 질문 3개, 1.2(토) 주말 일정과 다음 평일 6일차(1.4 월), ‘5일차까지 왔어요. 주말은 쉬어요’ 안내를 담았다.",
+      "threads": [
+        {
+          "post_id": "2027-01-02_sanasa_thread_20",
+          "post_at_kst": "2027-01-02T10:30:00+09:00",
+          "text": "굿무닝 시즌 5, 오늘은 토요일이에요 ☀️\n굿무닝은 평일 기준이라 오늘은 활동일이 아니에요. 주말엔 아침 인증 없이 푹 쉬어 가세요.\n다음 평일 6일차는 1.4(월)이에요. 5일차 아침에 하던 한 가지 그대로 다시 이어 가면 돼요.\n평일 10일 중 5일을 지났어요 ☀️"
+        },
+        {
+          "post_id": "2027-01-02_sanasa_thread_21",
+          "post_at_kst": "2027-01-02T16:30:00+09:00",
+          "text": "굿무닝 5일차 뒤, 첫 주말 보내는 법. ☀️\n① 토요일·일요일은 활동일이 아니에요 — 인증 걱정 없이 쉬어요.\n② 하고 싶으면 아침 한 가지를 해 보셔도 돼요. 인증은 다음 평일부터.\n③ 월요일에 하려던 한 가지를 오늘 한 줄 적어 두면 6일차가 가벼워요. (※ 예시)\n다음 평일 6일차는 1.4(월)이에요. 활동 기간은 12.28(월)~1.8(금) 평일 10일."
+        }
+      ]
+    },
+    {
+      "post_id": "2027-01-02_berakio_carousel_01",
+      "account": "berakio.kr",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2027-01-02T12:00:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/slide_05.png"
+      ],
+      "caption": "문의가 카톡·DM·전화에 흩어져 있다면 — 한 표로 모으는 순서. (사장님 자동화 노트 · 10)\n\n문의를 놓치는 건 문의가 많아서가 아니라, 들어오는 곳이 여러 군데라서예요.\n① 접수 — 폼 하나로 받기. 폼의 ‘응답 → 스프레드시트로 연결’ 한 번이면 표에 자동으로 쌓여요. 전화 문의는 통화 뒤 한 줄 메모.\n② 표 — 한 줄에 같은 형식. 접수일·채널·이름·내용 요약·상태, 다섯 칸. 처리 상태는 접수·답변·완료 세 단계면 충분해요.\n③ 알림 — 새 문의만 한 번. 새 행이 생기면 메일·카톡으로 알림. 예) 5분마다 새 접수만 한 번 (※ 예시)\n\n답하기 전에 한 줄 먼저 기록해요. 나중에 적으려다 잊어요.\n한 표에 모은 뒤에도 판단이 필요한 건 사장님이 봐요. 가격·재고·환불·불만은 자동으로 답하지 말고 ‘확인 필요’로 표시해 두고, 사람이 확인해요.\n표에는 고객 이름·연락처가 들어가니 공개 링크로 두지 말고, 필요한 사람만 볼 수 있게 권한을 걸어요.\n\n이번 주, 문의 들어오는 곳부터 세어 보세요. 지난 2주 문의를 채널별로 세고, 가장 많은 채널 하나만 폼으로 묶으면 돼요.\n댓글에 ‘내 업무 하나’만 남겨주세요. 예) “카톡·DM 문의가 흩어져 있어요.”\n7일 구축 신청은 프로필 1번 신청서에서. 오렌지씨는 작은 가게·1인 사업자를 위한 웹사이트·앱·업무 자동화를 만들고 운영까지 맡습니다. 초기 제작비 0원, 운영·유지보수만 월 구독.\n\n#소상공인 #자영업자 #업무자동화 #1인사업자 #오렌지씨",
+      "first_comment": "카톡·DM·전화로 흩어진 문의를 한 표로 모으는 순서 — 접수·표·알림 세 가지예요. 댓글에 ‘내 업무 하나’ 남겨주시면 자동화 가능한지 답글로 정리해 드려요. 7일 구축 신청은 프로필 1번 신청서.",
+      "alt_text": "검정 바탕에 앰버 강조 글씨로 ‘문의가 카톡·DM·전화에 흩어져 있다면, 한 표로.’가 적힌 berakio.kr 표지. 이어지는 4장에서 흩어져 있을 때 문의가 새는 이유, 폼→표→알림 3단계, 사람이 확인할 것 3가지, 댓글 ‘내 업무 하나’ CTA와 프로필 1번 신청서 안내를 담았다.",
+      "threads": [
+        {
+          "post_id": "2027-01-02_berakio_thread_20",
+          "post_at_kst": "2027-01-02T11:30:00+09:00",
+          "text": "소신발언: 문의를 놓치는 건 문의가 많아서가 아니라, 들어오는 곳이 여러 군데라서예요.\n카톡·인스타 DM·전화·문자로 들어오면 확인도 따로, 누가 답했는지도 따로예요.\n한 줄씩 같은 형식으로 한 표에 모으고, 새 문의만 한 번 알림이 오게 하면 돼요.\n첫 줄은 접수 — 답하기 전에 먼저 기록해요."
+        },
+        {
+          "post_id": "2027-01-02_berakio_thread_21",
+          "post_at_kst": "2027-01-02T20:30:00+09:00",
+          "text": "새해 첫 주말, 문의를 한 표로 모으는 첫걸음. (※ 예시)\n[접수일] 1.3 · [채널] 카톡 · [이름] 손님 A · [내용] 주말 예약 문의 · [상태] 접수\n이 다섯 칸만 첫 줄에 넣어 두세요.\n지난 2주 문의를 채널별로 세어 보고, 가장 많은 채널 하나만 폼 링크로 받아 보세요."
+        }
+      ]
+    },
+    {
+      "post_id": "2027-01-02_basement_carousel_01",
+      "account": "basementzerob0",
+      "slot": 1,
+      "format": "carousel",
+      "post_at_kst": "2027-01-02T12:30:00+09:00",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/slide_01.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/slide_02.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/slide_03.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/slide_04.png",
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/slide_05.png"
+      ],
+      "caption": "썸이 조용해질 때, 딱 한 번 보내는 문장.\n\n01 재촉과 안부의 차이\n“왜 연락이 없어?”보다 “생각나서.”\n재촉은 답을 요구해요. 안부는 답이 없어도 어색하지 않게 끝나요.\n상대가 왜 조용한지, 대화창만 봐서는 알 수 없어요.\n\n02 보낼 문장\n“오늘 지나가다 네 생각 났어. 잘 지내?”\n생각났다는 것만 전해요. 질문이 무거우면 답하기도 무거워져요.\n예) “저번에 말한 발표, 잘 끝났어?” (※ 예시 문장)\n\n03 기다리기의 규칙\n보내기 전에 ‘이 답이 없으면 여기서 멈춘다’를 정해 두세요.\n날짜를 정해 두면, 기다리는 밤이 길어지지 않아요.\n\n댓글에 ‘문장’ 두 글자만 남겨주시면, 썸이 조용해질 때 보낼 한 줄을 DM으로 골라드려요.\n(전자책 《상황별 문장 30개》 17,000원 · 1:1 연애 고민 상담 20분 19,000원부터 — 프로필 링크)\n\n#연애상담 #연애문장 #썸 #소통 #오렌지씨",
+      "first_comment": "‘문장’ 남겨주시면 썸이 조용해질 때 보낼 한 줄을 골라 DM으로 보내드려요. 지금 대화가 어느쯤인지 한 줄로 적어주시면 더 맞춰서 드릴게요.",
+      "alt_text": "검정 바탕에 웜화이트 명조와 감귤색 강조로 ‘썸이 조용해질 때, 딱 한 번 보내는 문장.’이 적힌 basementzerob0 표지. 이어지는 4장에서 재촉과 안부의 차이, 보낼 문장 예시, 기다리기 규칙, 댓글 ‘문장’ CTA를 담았다.",
+      "threads": [
+        {
+          "post_id": "2027-01-02_basement_thread_20",
+          "post_at_kst": "2027-01-02T14:00:00+09:00",
+          "text": "새해 첫 주말, 연락이 뜸해진 썸이 있나요?\n① 마지막 연락이 며칠 전인지 ② 그 뒤에 내가 보낸 게 몇 개인지 ③ 내가 정말 궁금한 게 무엇인지.\n댓글에 상황 한 줄만 남겨주시면, 재촉이 아닌 한 문장으로 다듬어 드릴게요."
+        },
+        {
+          "post_id": "2027-01-02_basement_thread_21",
+          "post_at_kst": "2027-01-02T18:30:00+09:00",
+          "text": "썸이 조용해질 때, 오늘 꺼낼 한 문장.\n“오늘 지나가다 네 생각 났어. 잘 지내?”\n생각났다는 것만 전해요. 질문이 무거우면 답하기도 무거워져요.\n보내고 나면 한 번만 기다려요. 보내기 전에 ‘이 답이 없으면 여기서 멈춘다’를 정해 두세요."
+        }
+      ]
+    },
+    {
+      "post_id": "2027-01-02_sanasa_reel_01",
+      "account": "sanasa.team",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2027-01-02T19:00:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/sanasa/reel_cover.png"
+      ],
+      "duration_sec": 13.1,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "굿무닝 시즌 5 · 첫 주말, 오늘은 쉬어 가는 날이에요. ☀️\n\n굿무닝 활동은 평일 아침이에요. 토요일인 1.2(토)는 활동일이 아니에요. 5일차까지 온 것만으로 충분해요.\n· 활동 기간: 12.28(월)~1.8(금) · 평일 10일 · 온라인\n· 참가비: 무료 · 완주 선물 없음\n\n다음 평일 6일차는 1.4(월)이에요. 하던 한 가지 그대로 다시 이어 가요.\n놓친 날이 있어도 괜찮아요. 다음 날 다시 이어 가면 돼요.\n문의 sanasa.team@gmail.com\n\n#굿무닝 #무무연구소 #사나사 #아침습관 #청년지원",
+      "first_comment": "오늘은 굿무닝 주말이에요 ☀️ 1.2(토)는 활동일이 아니에요. 다음 평일 6일차는 1.4(월) — 5일차에 하던 아침 한 가지 그대로 다시 이어 가요.",
+      "alt_text": "9:16 세로 영상. 아침 물컵 사진과 ‘첫 주말, 쉬어 가는 날이에요.’ 훅으로 시작해, ‘오늘은 쉬어 가는 날이에요’, ‘다음 평일 6일차는 1.4(월)이에요’, 짙은 초록 화면의 ‘5일차까지 온 것만으로 충분해요’, ‘첫 주말은, 쉬어 가도 돼요’ 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.7s",
+          "visual": "아침 물컵 사진 풀블리드 + 위쪽 종이색 그라디언트",
+          "text": "첫 주말, 쉬어 가는 날이에요. / 굿무닝 시즌 5 · 주말 · 1.2(토) / 12.28(월)~1.8(금) · 평일 10일 · 온라인 · 무료 / 토요일인 오늘은 활동일이 아니에요."
+        },
+        {
+          "cut": 2,
+          "t": "2.7–5.1s",
+          "visual": "종이색 워시 + 큰 명조 3행",
+          "text": "주말엔 아무것도 안 해도 돼요. / 오늘은 쉬어 가는 날이에요. / 굿무닝 활동은 평일 아침이에요. 토요일·일요일은 인증 없이 쉬어요."
+        },
+        {
+          "cut": 3,
+          "t": "5.1–7.6s",
+          "visual": "종이색 워시 + 큰 명조 3행",
+          "text": "월요일에 다시 이어 가요. / 다음 평일 6일차는 1.4(월)이에요. / 5일차 아침에 하던 한 가지 그대로 다시 시작하면 돼요."
+        },
+        {
+          "cut": 4,
+          "t": "7.6–10.3s",
+          "visual": "짙은 초록 풀스크린",
+          "text": "평일 10일 중 5일 지났어요. / 5일차까지 온 것만으로 충분해요. / 평일 10일 · 12.28(월)~1.8(금) / 다음 평일 6일차는 1.4(월)이에요."
+        },
+        {
+          "cut": 5,
+          "t": "10.3–13.1s",
+          "visual": "물컵 사진 + 종이색 그라디언트",
+          "text": "첫 주말은, 쉬어 가도 돼요. / 문의 sanasa.team@gmail.com / @sanasa.team / 굿무닝 시즌 5 · 1.2(토) 주말 · 무료"
+        }
+      ],
+      "threads": []
+    },
+    {
+      "post_id": "2027-01-02_berakio_reel_01",
+      "account": "berakio.kr",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2027-01-02T19:30:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/berakio/reel_cover.png"
+      ],
+      "duration_sec": 13.2,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "문의가 카톡·DM·전화에 흩어져 있다면 — 한 표로 모으는 순서.\n\n✗ 카톡, DM, 전화, 문자… — 들어오는 곳마다 확인이 따로. 누가 답했는지도 모르고, 같은 손님이 두 번 물어봐요.\n✓ 01 접수 — 폼 하나로 받기. 폼 응답은 표로 자동, 전화는 한 줄 메모.\n✓ 02 표 — 한 줄에 같은 형식. 접수일·채널·이름·내용·상태 다섯 칸.\n✓ 03 알림 — 새 문의만 한 번. 새 행이 쌓이면 메일·카톡으로.\n\n답하기 전에 한 줄 먼저 기록해요. 나중에 적으려다 잊어요.\n※ 가격·재고·환불·불만은 자동으로 답하지 않고 ‘확인 필요’로 표시한 뒤 사람이 확인해요.\n\n댓글에 ‘내 업무 하나’만 남겨주세요. 7일 구축 신청은 프로필 1번 신청서.\n· 초기 제작비 0원 · 운영·유지보수만 월 구독\n\n#소상공인 #자영업자 #업무자동화 #1인사업자 #오렌지씨",
+      "first_comment": "카톡·DM·전화로 흩어진 문의를 한 표로 모으는 순서 — 접수·표·알림 세 가지예요. 댓글에 ‘내 업무 하나’ 남겨주시면 자동화 가능한지 답글로 정리해 드려요. 7일 구축 신청은 프로필 1번 신청서.",
+      "alt_text": "9:16 세로 영상. 검정 화면에 ‘문의가 카톡·DM·전화에 흩어져 있다면, 한 표로.’ 훅으로 시작해, ✗ ‘카톡, DM, 전화, 문자…’, ✓ 한 표로 모으는 3단계, ‘답하기 전에 한 줄 먼저 기록해요’, ‘댓글에 내 업무 하나 남겨주세요’ CTA 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.7s",
+          "visual": "짙은 검정 풀스크린 + 앰버 글로우",
+          "text": "문의가 카톡·DM·전화에 흩어져 있다면, 한 표로. / 새해 첫 주말, 문의를 한 곳에 모으는 순서 3단계."
+        },
+        {
+          "cut": 2,
+          "t": "2.7–5.1s",
+          "visual": "검정 바탕 카드, ✗ 흩어져 있으면",
+          "text": "✗ 카톡, DM, 전화, 문자… / 들어오는 곳마다 확인이 따로. 누가 답했는지도 모르고, 같은 손님이 두 번 물어봐요."
+        },
+        {
+          "cut": 3,
+          "t": "5.1–7.9s",
+          "visual": "앰버 체크, ✓ 한 표로 모으는 3단계",
+          "text": "01 접수 — 폼 하나로 받기 / 02 표 — 한 줄에 같은 형식 / 03 알림 — 새 문의만 한 번 / ※ 가격·환불은 ‘확인 필요’ 표시 뒤 사람이 확인"
+        },
+        {
+          "cut": 4,
+          "t": "7.9–10.4s",
+          "visual": "짙은 검정 풀스크린 + 큰 문장",
+          "text": "답하기 전에 한 줄 먼저 기록해요. / 나중에 적으려다 잊어요. 가격·환불은 자동으로 답하지 않고, 사람이 확인해요."
+        },
+        {
+          "cut": 5,
+          "t": "10.4–13.2s",
+          "visual": "짙은 검정 풀스크린 + 앰버 CTA",
+          "text": "댓글에 ‘내 업무 하나’ 남겨주세요. / 이번 주 문의 들어오는 곳부터 세어 보세요. 7일 구축 신청은 프로필 1번 신청서. / @berakio.kr · 프로필 1번 신청서 / 초기 제작비 0원 · 운영·유지보수만 월 구독"
+        }
+      ],
+      "threads": []
+    },
+    {
+      "post_id": "2027-01-02_basement_reel_01",
+      "account": "basementzerob0",
+      "slot": 2,
+      "format": "reel",
+      "post_at_kst": "2027-01-02T21:00:00+09:00",
+      "video_url": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/reel.mp4",
+      "cover_image": "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/reel_cover.png",
+      "images": [
+        "https://ghkdgh2365.github.io/b0-advent-calendar/sns/batches/2027-01-01_batch10/basementzerob0/reel_cover.png"
+      ],
+      "duration_sec": 13.3,
+      "ratio": "9:16",
+      "dimensions": "1080x1920",
+      "caption": "썸이 조용해질 때, 딱 한 번 보내는 문장.\n\n✗ “왜 연락이 없어?” — 재촉은 답을 요구해요.\n✓ “생각나서.” — 안부는 답이 없어도 어색하지 않게 끝나요.\n\n02 보낼 문장 — “오늘 지나가다 네 생각 났어. 잘 지내?”\n생각났다는 것만 전해요. 질문이 무거우면 답하기도 무거워져요.\n03 기다리기 규칙 — 보내기 전에 ‘이 답이 없으면 여기서 멈춘다’를 정해 두세요.\n\n댓글에 ‘문장’ 두 글자만 남기면, 썸이 조용해질 때 보낼 한 줄을 DM으로 골라드려요.\n《상황별 문장 30개》 · 1:1 상담은 프로필 링크\n\n#연애상담 #연애문장 #썸 #소통 #오렌지씨",
+      "first_comment": "‘문장’ 남겨주시면 썸이 조용해질 때 보낼 한 줄을 골라 DM으로 보내드려요. 지금 대화가 어느쯤인지 한 줄로 적어주시면 더 맞춰서 드릴게요.",
+      "alt_text": "9:16 세로 영상. 검정 화면에 ‘썸이 조용해질 때, 딱 한 번 보내는 문장.’ 훅으로 시작해, ‘왜 연락이 없어?’보다 ‘생각나서.’, 보낼 문장 ‘오늘 지나가다 네 생각 났어. 잘 지내?’, ‘보내고 나면 한 번만 기다려요’, ‘댓글에 문장 → 보낼 한 줄 DM으로’ 순서로 넘어간다. 무음 영상(현장에서 오디오 추가 가능).",
+      "script": [
+        {
+          "cut": 1,
+          "t": "0.0–2.8s",
+          "visual": "퓨어 블랙 풀스크린 + 명조 큰 문장",
+          "text": "썸이 조용해질 때, 딱 한 번 보내는 문장. / 1월 2일, 연락이 뜸해진 그 사람에게 재촉 대신 건네는 한 줄."
+        },
+        {
+          "cut": 2,
+          "t": "2.8–5.2s",
+          "visual": "퓨어 블랙 풀스크린 + 명조",
+          "text": "01 재촉과 안부의 차이 / “왜 연락이 없어?”보다 “생각나서.” / 재촉은 답을 요구해요. 안부는 답이 없어도 어색하지 않게 끝나요."
+        },
+        {
+          "cut": 3,
+          "t": "5.2–8.0s",
+          "visual": "퓨어 블랙 풀스크린 + 명조",
+          "text": "02 보낼 문장 / “오늘 지나가다 네 생각 났어. 잘 지내?” / 생각났다는 것만 전해요. 질문이 무거우면 답하기도 무거워져요."
+        },
+        {
+          "cut": 4,
+          "t": "8.0–10.5s",
+          "visual": "퓨어 블랙 풀스크린 + 명조",
+          "text": "03 기다리기 규칙 / 보내고 나면, 한 번만 기다려요. / 보내기 전에 정해 두세요. ‘이 답이 없으면 여기서 멈춘다.’"
+        },
+        {
+          "cut": 5,
+          "t": "10.5–13.3s",
+          "visual": "퓨어 블랙 풀스크린 + CTA",
+          "text": "댓글에 ‘문장’ → 썸이 조용해질 때 보낼 한 줄 DM으로. / @basementzerob0 / 《상황별 문장 30개》 · 1:1 상담은 프로필 링크"
+        }
+      ],
+      "threads": []
     }
   ],
   "threads": [
@@ -2664,7 +2904,49 @@
       "kind": "실전 문장",
       "post_at_kst": "2027-01-01T18:30:00+09:00",
       "text": "새해 첫 거절, 오늘 꺼낼 한 문장.\n“초대해 줘서 고마워. 그런데 이번엔 어려워. 다음에 내가 먼저 연락할게.”\n이해 한 줄, 거절 한 줄, 관계 한 줄. 이유는 길게 붙이지 않아요.\n같은 부탁이 다시 오면 새 이유를 만들지 말고, 같은 문장을 차분하게 한 번 더 말해요."
+    },
+    {
+      "post_id": "2027-01-02_sanasa_thread_20",
+      "account": "sanasa.team",
+      "kind": "참여 안내",
+      "post_at_kst": "2027-01-02T10:30:00+09:00",
+      "text": "굿무닝 시즌 5, 오늘은 토요일이에요 ☀️\n굿무닝은 평일 기준이라 오늘은 활동일이 아니에요. 주말엔 아침 인증 없이 푹 쉬어 가세요.\n다음 평일 6일차는 1.4(월)이에요. 5일차 아침에 하던 한 가지 그대로 다시 이어 가면 돼요.\n평일 10일 중 5일을 지났어요 ☀️"
+    },
+    {
+      "post_id": "2027-01-02_sanasa_thread_21",
+      "account": "sanasa.team",
+      "kind": "실전 팁",
+      "post_at_kst": "2027-01-02T16:30:00+09:00",
+      "text": "굿무닝 5일차 뒤, 첫 주말 보내는 법. ☀️\n① 토요일·일요일은 활동일이 아니에요 — 인증 걱정 없이 쉬어요.\n② 하고 싶으면 아침 한 가지를 해 보셔도 돼요. 인증은 다음 평일부터.\n③ 월요일에 하려던 한 가지를 오늘 한 줄 적어 두면 6일차가 가벼워요. (※ 예시)\n다음 평일 6일차는 1.4(월)이에요. 활동 기간은 12.28(월)~1.8(금) 평일 10일."
+    },
+    {
+      "post_id": "2027-01-02_berakio_thread_20",
+      "account": "berakio.kr",
+      "kind": "소신발언",
+      "post_at_kst": "2027-01-02T11:30:00+09:00",
+      "text": "소신발언: 문의를 놓치는 건 문의가 많아서가 아니라, 들어오는 곳이 여러 군데라서예요.\n카톡·인스타 DM·전화·문자로 들어오면 확인도 따로, 누가 답했는지도 따로예요.\n한 줄씩 같은 형식으로 한 표에 모으고, 새 문의만 한 번 알림이 오게 하면 돼요.\n첫 줄은 접수 — 답하기 전에 먼저 기록해요."
+    },
+    {
+      "post_id": "2027-01-02_berakio_thread_21",
+      "account": "berakio.kr",
+      "kind": "실전 팁",
+      "post_at_kst": "2027-01-02T20:30:00+09:00",
+      "text": "새해 첫 주말, 문의를 한 표로 모으는 첫걸음. (※ 예시)\n[접수일] 1.3 · [채널] 카톡 · [이름] 손님 A · [내용] 주말 예약 문의 · [상태] 접수\n이 다섯 칸만 첫 줄에 넣어 두세요.\n지난 2주 문의를 채널별로 세어 보고, 가장 많은 채널 하나만 폼 링크로 받아 보세요."
+    },
+    {
+      "post_id": "2027-01-02_basement_thread_20",
+      "account": "basementzerob0",
+      "kind": "댓글 유도 질문",
+      "post_at_kst": "2027-01-02T14:00:00+09:00",
+      "text": "새해 첫 주말, 연락이 뜸해진 썸이 있나요?\n① 마지막 연락이 며칠 전인지 ② 그 뒤에 내가 보낸 게 몇 개인지 ③ 내가 정말 궁금한 게 무엇인지.\n댓글에 상황 한 줄만 남겨주시면, 재촉이 아닌 한 문장으로 다듬어 드릴게요."
+    },
+    {
+      "post_id": "2027-01-02_basement_thread_21",
+      "account": "basementzerob0",
+      "kind": "실전 문장",
+      "post_at_kst": "2027-01-02T18:30:00+09:00",
+      "text": "썸이 조용해질 때, 오늘 꺼낼 한 문장.\n“오늘 지나가다 네 생각 났어. 잘 지내?”\n생각났다는 것만 전해요. 질문이 무거우면 답하기도 무거워져요.\n보내고 나면 한 번만 기다려요. 보내기 전에 ‘이 답이 없으면 여기서 멈춘다’를 정해 두세요."
     }
   ],
-  "updated_at_kst": "2026-12-31T07:45:00+09:00"
+  "updated_at_kst": "2027-01-01T07:55:00+09:00"
 }
